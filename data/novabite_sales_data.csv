@@ -1,0 +1,1001 @@
+transaction_id,date,month,quarter,sku,product_name,category,subcategory,region,channel,sales_rep,units_sold,unit_price_usd,gross_revenue_usd,discount_pct,net_revenue_usd,cogs_usd,gross_profit_usd
+TXN-000001,2024-01-01,2024-01,Q1-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,North,General Trade,Robert Johnson,371,2.99,1109.29,0,1109.29,445.2,664.09
+TXN-000002,2024-01-13,2024-01,Q1-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,E-Commerce,David Smith,448,3.99,1787.52,20,1430.02,716.8,713.22
+TXN-000003,2024-01-09,2024-01,Q1-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,E-Commerce,David Smith,421,2.99,1258.79,15,1069.97,505.2,564.77
+TXN-000004,2024-02-06,2024-02,Q1-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,Direct to Consumer,Sarah Jenkins,266,7.99,2125.34,0,2125.34,851.2,1274.14
+TXN-000005,2024-03-07,2024-03,Q1-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,Direct to Consumer,David Smith,429,14.99,6430.71,10,5787.64,2788.5,2999.14
+TXN-000006,2024-02-18,2024-02,Q1-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,Modern Trade,Robert Johnson,742,12.5,9275,5,8811.25,3710,5101.25
+TXN-000007,2024-03-19,2024-03,Q1-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,Modern Trade,Emily Davis,585,2.99,1749.15,5,1661.69,702,959.69
+TXN-000008,2024-03-10,2024-03,Q1-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,North,General Trade,Emily Davis,416,8.99,3739.84,0,3739.84,1456,2283.84
+TXN-000009,2024-01-17,2024-01,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,North,General Trade,Robert Johnson,479,3.49,1671.71,5,1588.12,766.4,821.72
+TXN-000010,2024-01-20,2024-01,Q1-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,General Trade,James Wilson,449,14.99,6730.51,5,6393.98,2918.5,3475.48
+TXN-000011,2024-03-13,2024-03,Q1-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,E-Commerce,James Wilson,334,3.99,1332.66,10,1199.39,601.2,598.19
+TXN-000012,2024-03-25,2024-03,Q1-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,Modern Trade,Michael Chang,429,9.99,4285.71,15,3642.85,2145,1497.85
+TXN-000013,2024-01-28,2024-01,Q1-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,North,General Trade,Robert Johnson,349,8.99,3137.51,5,2980.63,1570.5,1410.13
+TXN-000014,2024-02-19,2024-02,Q1-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,North,Direct to Consumer,Emily Davis,307,7.99,2452.93,5,2330.28,1074.5,1255.78
+TXN-000015,2024-03-06,2024-03,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,North,Direct to Consumer,Jessica Taylor,408,3.49,1423.92,0,1423.92,652.8,771.12
+TXN-000016,2024-01-16,2024-01,Q1-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,Modern Trade,Amanda Ross,309,12.5,3862.5,0,3862.5,1545,2317.5
+TXN-000017,2024-01-01,2024-01,Q1-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,E-Commerce,Emily Davis,344,3.49,1200.56,15,1020.48,481.6,538.88
+TXN-000018,2024-03-13,2024-03,Q1-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,Direct to Consumer,Emily Davis,441,7.99,3523.59,5,3347.41,1411.2,1936.21
+TXN-000019,2024-03-02,2024-03,Q1-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,Modern Trade,Emily Davis,621,1.99,1235.79,0,1235.79,496.8,738.99
+TXN-000020,2024-01-25,2024-01,Q1-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,Modern Trade,James Wilson,753,3.99,3004.47,10,2704.02,1355.4,1348.62
+TXN-000021,2024-02-25,2024-02,Q1-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,E-Commerce,Emily Davis,412,12.5,5150,0,5150,2060,3090
+TXN-000022,2024-03-03,2024-03,Q1-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,General Trade,Robert Johnson,469,3.99,1871.31,0,1871.31,844.2,1027.11
+TXN-000023,2024-01-03,2024-01,Q1-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,E-Commerce,Emily Davis,397,3.99,1584.03,0,1584.03,635.2,948.83
+TXN-000024,2024-03-05,2024-03,Q1-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,North,Modern Trade,Michael Chang,813,8.99,7308.87,5,6943.43,2845.5,4097.93
+TXN-000025,2024-02-21,2024-02,Q1-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,Direct to Consumer,Jessica Taylor,331,1.99,658.69,0,658.69,264.8,393.89
+TXN-000026,2024-03-06,2024-03,Q1-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,General Trade,Emily Davis,373,3.99,1488.27,0,1488.27,596.8,891.47
+TXN-000027,2024-01-27,2024-01,Q1-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,Modern Trade,David Smith,481,3.99,1919.19,10,1727.27,769.6,957.67
+TXN-000028,2024-01-10,2024-01,Q1-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,General Trade,Jessica Taylor,376,4.99,1876.24,0,1876.24,864.8,1011.44
+TXN-000029,2024-02-18,2024-02,Q1-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,North,Direct to Consumer,Robert Johnson,256,3.49,893.44,0,893.44,409.6,483.84
+TXN-000030,2024-03-10,2024-03,Q1-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,Modern Trade,David Smith,423,3.49,1476.27,0,1476.27,592.2,884.07
+TXN-000031,2024-01-02,2024-01,Q1-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,North,E-Commerce,David Smith,427,1.99,849.73,5,807.24,341.6,465.64
+TXN-000032,2024-02-20,2024-02,Q1-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,North,Modern Trade,Michael Chang,420,6.25,2625,15,2231.25,1050,1181.25
+TXN-000033,2024-01-13,2024-01,Q1-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,North,Modern Trade,Robert Johnson,724,8.99,6508.76,5,6183.32,3258,2925.32
+TXN-000034,2024-03-12,2024-03,Q1-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,General Trade,Emily Davis,392,2.99,1172.08,0,1172.08,470.4,701.68
+TXN-000035,2024-02-08,2024-02,Q1-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,North,Direct to Consumer,Sarah Jenkins,241,8.99,2166.59,10,1949.93,1084.5,865.43
+TXN-000036,2024-03-02,2024-03,Q1-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,North,E-Commerce,Emily Davis,470,3.49,1640.3,5,1558.28,752,806.28
+TXN-000037,2024-02-13,2024-02,Q1-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,Modern Trade,David Smith,465,2.99,1390.35,5,1320.83,558,762.83
+TXN-000038,2024-03-12,2024-03,Q1-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,North,Modern Trade,Amanda Ross,726,1.99,1444.74,15,1228.03,580.8,647.23
+TXN-000039,2024-02-26,2024-02,Q1-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,Direct to Consumer,Emily Davis,329,12.5,4112.5,10,3701.25,1645,2056.25
+TXN-000040,2024-02-26,2024-02,Q1-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,General Trade,James Wilson,305,3.99,1216.95,5,1156.1,549,607.1
+TXN-000041,2024-01-05,2024-01,Q1-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,E-Commerce,David Smith,281,14.99,4212.19,5,4001.58,1826.5,2175.08
+TXN-000042,2024-01-12,2024-01,Q1-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,General Trade,David Smith,411,3.99,1639.89,0,1639.89,657.6,982.29
+TXN-000043,2024-03-21,2024-03,Q1-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,E-Commerce,James Wilson,370,14.99,5546.3,20,4437.04,2405,2032.04
+TXN-000044,2024-03-18,2024-03,Q1-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,North,General Trade,Jessica Taylor,418,4.5,1881,5,1786.95,752.4,1034.55
+TXN-000045,2024-01-05,2024-01,Q1-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,Modern Trade,Jessica Taylor,780,14.99,11692.2,10,10522.98,5070,5452.98
+TXN-000046,2024-03-19,2024-03,Q1-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,General Trade,Emily Davis,449,7.99,3587.51,0,3587.51,1436.8,2150.71
+TXN-000047,2024-02-16,2024-02,Q1-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,Modern Trade,Michael Chang,555,3.99,2214.45,10,1993,888,1105
+TXN-000048,2024-03-02,2024-03,Q1-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,Direct to Consumer,Amanda Ross,231,3.99,921.69,5,875.61,415.8,459.81
+TXN-000049,2024-03-07,2024-03,Q1-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,North,General Trade,Sarah Jenkins,392,1.99,780.08,0,780.08,313.6,466.48
+TXN-000050,2024-01-20,2024-01,Q1-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,Direct to Consumer,David Smith,226,9.99,2257.74,5,2144.85,1130,1014.85
+TXN-000051,2024-02-28,2024-02,Q1-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,E-Commerce,Michael Chang,336,3.99,1340.64,15,1139.54,537.6,601.94
+TXN-000052,2024-01-24,2024-01,Q1-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,Modern Trade,Emily Davis,373,3.99,1488.27,5,1413.86,596.8,817.06
+TXN-000053,2024-02-03,2024-02,Q1-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,North,General Trade,James Wilson,456,8.99,4099.44,5,3894.47,2052,1842.47
+TXN-000054,2024-03-20,2024-03,Q1-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,Direct to Consumer,David Smith,388,3.99,1548.12,0,1548.12,620.8,927.32
+TXN-000055,2024-02-25,2024-02,Q1-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,North,General Trade,Jessica Taylor,449,8.99,4036.51,5,3834.68,2020.5,1814.18
+TXN-000056,2024-03-13,2024-03,Q1-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,Modern Trade,Emily Davis,549,3.99,2190.51,0,2190.51,988.2,1202.31
+TXN-000057,2024-03-06,2024-03,Q1-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,Direct to Consumer,James Wilson,249,3.99,993.51,0,993.51,398.4,595.11
+TXN-000058,2024-01-24,2024-01,Q1-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,North,General Trade,Sarah Jenkins,482,8.99,4333.18,5,4116.52,1687,2429.52
+TXN-000059,2024-02-05,2024-02,Q1-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,General Trade,James Wilson,466,9.99,4655.34,5,4422.57,2330,2092.57
+TXN-000060,2024-02-11,2024-02,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,North,Modern Trade,Emily Davis,502,3.49,1751.98,5,1664.38,803.2,861.18
+TXN-000061,2025-01-30,2025-01,Q1-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,Direct to Consumer,Robert Johnson,2,4.99,9.98,0,9.98,4.6,5.38
+TXN-000062,2024-01-17,2024-01,Q1-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,East,Direct to Consumer,Michael Chang,2,3.49,6.98,5,6.63,3.2,3.43
+TXN-000063,2024-10-12,2024-10,Q4-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,North,General Trade,James Wilson,156,6.25,975,0,975,390,585
+TXN-000064,2025-05-04,2025-05,Q2-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,Modern Trade,Emily Davis,735,1.99,1462.65,5,1389.52,588,801.52
+TXN-000065,2024-05-31,2024-05,Q2-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,Central,General Trade,Jessica Taylor,149,3.99,594.51,5,564.78,238.4,326.38
+TXN-000066,2024-06-21,2024-06,Q2-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,Central,General Trade,David Smith,59,7.99,471.41,5,447.84,206.5,241.34
+TXN-000067,2024-03-25,2024-03,Q1-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,Modern Trade,Robert Johnson,783,3.49,2732.67,5,2596.04,1096.2,1499.84
+TXN-000068,2025-08-13,2025-08,Q3-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,Direct to Consumer,Emily Davis,298,8.99,2679.02,10,2411.12,1043,1368.12
+TXN-000069,2024-07-13,2024-07,Q3-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,South,General Trade,Emily Davis,145,2.99,433.55,0,433.55,174,259.55
+TXN-000070,2025-07-19,2025-07,Q3-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,West,E-Commerce,Emily Davis,336,8.99,3020.64,25,2265.48,1176,1089.48
+TXN-000071,2024-11-05,2024-11,Q4-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,South,General Trade,David Smith,65,1.99,129.35,5,122.88,52,70.88
+TXN-000072,2024-06-07,2024-06,Q2-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,Direct to Consumer,David Smith,27,4.99,134.73,5,127.99,62.1,65.89
+TXN-000073,2025-05-25,2025-05,Q2-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,South,General Trade,Robert Johnson,62,8.99,557.38,5,529.51,279,250.51
+TXN-000074,2025-03-01,2025-03,Q1-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,East,Modern Trade,Michael Chang,408,2.99,1219.92,0,1219.92,489.6,730.32
+TXN-000075,2024-08-18,2024-08,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,General Trade,Michael Chang,327,3.49,1141.23,0,1141.23,523.2,618.03
+TXN-000076,2025-01-31,2025-01,Q1-2025,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,East,E-Commerce,Emily Davis,197,3.49,687.53,15,584.4,315.2,269.2
+TXN-000077,2025-08-31,2025-08,Q3-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,West,E-Commerce,Michael Chang,80,3.99,319.2,0,319.2,128,191.2
+TXN-000078,2024-05-18,2024-05,Q2-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Robert Johnson,270,3.49,942.3,10,848.07,432,416.07
+TXN-000079,2025-11-23,2025-11,Q4-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,Central,Direct to Consumer,David Smith,15,4.25,63.75,5,60.56,27,33.56
+TXN-000080,2025-04-20,2025-04,Q2-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,Central,E-Commerce,Emily Davis,233,2.99,696.67,5,661.84,279.6,382.24
+TXN-000081,2024-02-04,2024-02,Q1-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,East,General Trade,Jessica Taylor,148,2.99,442.52,0,442.52,177.6,264.92
+TXN-000082,2024-04-30,2024-04,Q2-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,East,General Trade,Sarah Jenkins,195,3.99,778.05,0,778.05,312,466.05
+TXN-000083,2024-02-17,2024-02,Q1-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,E-Commerce,Jessica Taylor,518,9.99,5174.82,20,4139.86,2590,1549.86
+TXN-000084,2024-08-28,2024-08,Q3-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,East,Direct to Consumer,Michael Chang,21,9.99,209.79,5,199.3,105,94.3
+TXN-000085,2024-02-27,2024-02,Q1-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,Central,Direct to Consumer,Michael Chang,9,3.49,31.41,0,31.41,14.4,17.01
+TXN-000086,2024-01-21,2024-01,Q1-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,East,E-Commerce,Emily Davis,36,9.99,359.64,15,305.69,180,125.69
+TXN-000087,2024-11-09,2024-11,Q4-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,North,General Trade,Sarah Jenkins,194,8.99,1744.06,5,1656.86,873,783.86
+TXN-000088,2025-06-09,2025-06,Q2-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,Direct to Consumer,Emily Davis,200,4.25,850,0,850,360,490
+TXN-000089,2024-02-17,2024-02,Q1-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,South,E-Commerce,Amanda Ross,96,6.25,600,5,570,240,330
+TXN-000090,2025-12-19,2025-12,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,General Trade,Robert Johnson,312,3.49,1088.88,0,1088.88,499.2,589.68
+TXN-000091,2025-04-19,2025-04,Q2-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,Modern Trade,Emily Davis,642,3.99,2561.58,10,2305.42,1155.6,1149.82
+TXN-000092,2024-12-26,2024-12,Q4-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,West,Direct to Consumer,David Smith,20,2.99,59.8,10,53.82,24,29.82
+TXN-000093,2024-06-11,2024-06,Q2-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,Modern Trade,Sarah Jenkins,222,8.99,1995.78,0,1995.78,777,1218.78
+TXN-000094,2024-01-12,2024-01,Q1-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,North,E-Commerce,Michael Chang,374,8.99,3362.26,20,2689.81,1683,1006.81
+TXN-000095,2024-06-16,2024-06,Q2-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,General Trade,James Wilson,350,3.49,1221.5,0,1221.5,560,661.5
+TXN-000096,2025-03-14,2025-03,Q1-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,Modern Trade,Emily Davis,557,1.99,1108.43,10,997.59,445.6,551.99
+TXN-000097,2025-06-15,2025-06,Q2-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,South,Direct to Consumer,James Wilson,31,9.99,309.69,5,294.21,155,139.21
+TXN-000098,2025-06-06,2025-06,Q2-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,East,E-Commerce,Michael Chang,150,1.99,298.5,10,268.65,120,148.65
+TXN-000099,2025-07-24,2025-07,Q3-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,East,E-Commerce,Emily Davis,275,6.25,1718.75,15,1460.94,687.5,773.44
+TXN-000100,2025-05-02,2025-05,Q2-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,South,General Trade,Emily Davis,223,3.99,889.77,0,889.77,401.4,488.37
+TXN-000101,2024-02-10,2024-02,Q1-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,Central,Direct to Consumer,Michael Chang,10,2.99,29.9,5,28.4,12,16.4
+TXN-000102,2024-03-28,2024-03,Q1-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,South,E-Commerce,James Wilson,51,8.99,458.49,5,435.57,229.5,206.07
+TXN-000103,2025-04-06,2025-04,Q2-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,Direct to Consumer,David Smith,47,3.49,164.03,10,147.63,65.8,81.83
+TXN-000104,2025-09-23,2025-09,Q3-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,West,General Trade,Emily Davis,420,6.25,2625,5,2493.75,1050,1443.75
+TXN-000105,2025-10-29,2025-10,Q4-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,North,Direct to Consumer,Robert Johnson,46,1.99,91.54,10,82.39,36.8,45.59
+TXN-000106,2024-09-28,2024-09,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,South,Direct to Consumer,Sarah Jenkins,7,3.49,24.43,5,23.21,11.2,12.01
+TXN-000107,2024-11-02,2024-11,Q4-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,East,E-Commerce,David Smith,93,7.99,743.07,5,705.92,297.6,408.32
+TXN-000108,2024-08-29,2024-08,Q3-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,South,Modern Trade,David Smith,431,3.49,1504.19,5,1428.98,603.4,825.58
+TXN-000109,2024-07-04,2024-07,Q3-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,South,Direct to Consumer,Amanda Ross,46,4.99,229.54,5,218.06,105.8,112.26
+TXN-000110,2025-03-02,2025-03,Q1-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,E-Commerce,Jessica Taylor,129,12.5,1612.5,20,1290,645,645
+TXN-000111,2024-11-08,2024-11,Q4-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,Central,E-Commerce,Sarah Jenkins,69,3.99,275.31,5,261.54,124.2,137.34
+TXN-000112,2024-01-24,2024-01,Q1-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,West,Modern Trade,Amanda Ross,400,1.99,796,0,796,320,476
+TXN-000113,2025-05-01,2025-05,Q2-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,West,Direct to Consumer,James Wilson,17,14.99,254.83,10,229.35,110.5,118.85
+TXN-000114,2025-03-10,2025-03,Q1-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,E-Commerce,Emily Davis,354,2.99,1058.46,0,1058.46,424.8,633.66
+TXN-000115,2025-12-30,2025-12,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,East,General Trade,Jessica Taylor,57,3.49,198.93,0,198.93,91.2,107.73
+TXN-000116,2025-10-03,2025-10,Q4-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,East,E-Commerce,Emily Davis,422,14.99,6325.78,15,5376.91,2743,2633.91
+TXN-000117,2024-03-09,2024-03,Q1-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,East,Modern Trade,Sarah Jenkins,491,3.99,1959.09,10,1763.18,785.6,977.58
+TXN-000118,2025-02-17,2025-02,Q1-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,Modern Trade,Amanda Ross,421,7.99,3363.79,5,3195.6,1347.2,1848.4
+TXN-000119,2025-05-22,2025-05,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,General Trade,Robert Johnson,378,3.49,1319.22,5,1253.26,604.8,648.46
+TXN-000120,2025-10-17,2025-10,Q4-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,Central,Direct to Consumer,Emily Davis,228,2.99,681.72,0,681.72,273.6,408.12
+TXN-000121,2024-08-31,2024-08,Q3-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,E-Commerce,Robert Johnson,72,3.99,287.28,15,244.19,129.6,114.59
+TXN-000122,2025-08-29,2025-08,Q3-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,Modern Trade,Jessica Taylor,320,8.99,2876.8,15,2445.28,1120,1325.28
+TXN-000123,2025-10-14,2025-10,Q4-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,Central,E-Commerce,James Wilson,79,7.99,631.21,20,504.97,276.5,228.47
+TXN-000124,2024-12-10,2024-12,Q4-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,North,Modern Trade,Emily Davis,296,8.49,2513.04,10,2261.74,1006.4,1255.34
+TXN-000125,2024-05-01,2024-05,Q2-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,North,Modern Trade,Amanda Ross,449,7.99,3587.51,10,3228.76,1571.5,1657.26
+TXN-000126,2025-04-12,2025-04,Q2-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,East,Modern Trade,James Wilson,227,9.99,2267.73,15,1927.57,1135,792.57
+TXN-000127,2024-10-27,2024-10,Q4-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,Modern Trade,Emily Davis,266,4.99,1327.34,10,1194.61,611.8,582.81
+TXN-000128,2025-10-03,2025-10,Q4-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,Central,E-Commerce,Emily Davis,266,2.99,795.34,25,596.5,319.2,277.3
+TXN-000129,2024-05-10,2024-05,Q2-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,Direct to Consumer,Robert Johnson,9,3.49,31.41,10,28.27,12.6,15.67
+TXN-000130,2024-04-04,2024-04,Q2-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,West,E-Commerce,James Wilson,34,3.49,118.66,25,89,47.6,41.4
+TXN-000131,2024-11-16,2024-11,Q4-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,E-Commerce,Michael Chang,114,9.99,1138.86,5,1081.92,570,511.92
+TXN-000132,2025-07-08,2025-07,Q3-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,East,Direct to Consumer,Emily Davis,306,7.99,2444.94,0,2444.94,1071,1373.94
+TXN-000133,2025-02-20,2025-02,Q1-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,Modern Trade,Amanda Ross,232,8.99,2085.68,15,1772.83,1044,728.83
+TXN-000134,2025-02-01,2025-02,Q1-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,General Trade,James Wilson,145,3.49,506.05,0,506.05,203,303.05
+TXN-000135,2024-05-27,2024-05,Q2-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,Direct to Consumer,Robert Johnson,48,3.99,191.52,10,172.37,76.8,95.57
+TXN-000136,2024-06-23,2024-06,Q2-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,East,General Trade,Michael Chang,126,1.99,250.74,0,250.74,100.8,149.94
+TXN-000137,2025-10-15,2025-10,Q4-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,North,Direct to Consumer,Michael Chang,33,7.99,263.67,5,250.49,115.5,134.99
+TXN-000138,2025-07-25,2025-07,Q3-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,General Trade,James Wilson,163,4.99,813.37,0,813.37,374.9,438.47
+TXN-000139,2024-07-21,2024-07,Q3-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,North,E-Commerce,James Wilson,81,4.5,364.5,15,309.82,145.8,164.02
+TXN-000140,2024-03-18,2024-03,Q1-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,East,Modern Trade,David Smith,145,1.99,288.55,10,259.69,116,143.69
+TXN-000141,2025-06-10,2025-06,Q2-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,South,Modern Trade,Amanda Ross,451,3.49,1573.99,5,1495.29,631.4,863.89
+TXN-000142,2025-08-07,2025-08,Q3-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,South,Modern Trade,James Wilson,496,7.99,3963.04,15,3368.58,1736,1632.58
+TXN-000143,2025-08-10,2025-08,Q3-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,East,E-Commerce,James Wilson,28,3.99,111.72,5,106.13,44.8,61.33
+TXN-000144,2025-11-07,2025-11,Q4-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,East,Direct to Consumer,Emily Davis,249,3.99,993.51,0,993.51,398.4,595.11
+TXN-000145,2025-11-22,2025-11,Q4-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,West,Modern Trade,Michael Chang,328,2.99,980.72,5,931.68,393.6,538.08
+TXN-000146,2024-12-23,2024-12,Q4-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,West,Direct to Consumer,David Smith,15,9.99,149.85,0,149.85,75,74.85
+TXN-000147,2025-05-13,2025-05,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Michael Chang,315,3.49,1099.35,5,1044.38,504,540.38
+TXN-000148,2025-01-16,2025-01,Q1-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,Modern Trade,Emily Davis,611,4.99,3048.89,10,2744,1405.3,1338.7
+TXN-000149,2024-03-23,2024-03,Q1-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,E-Commerce,Robert Johnson,410,4.99,2045.9,20,1636.72,943,693.72
+TXN-000150,2025-12-16,2025-12,Q4-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,South,Direct to Consumer,Amanda Ross,42,2.99,125.58,10,113.02,50.4,62.62
+TXN-000151,2025-09-27,2025-09,Q3-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,North,Modern Trade,James Wilson,201,4.5,904.5,15,768.82,361.8,407.02
+TXN-000152,2024-01-15,2024-01,Q1-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,East,Direct to Consumer,Robert Johnson,14,7.99,111.86,5,106.27,44.8,61.47
+TXN-000153,2024-07-03,2024-07,Q3-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,North,Direct to Consumer,Sarah Jenkins,41,6.25,256.25,10,230.63,102.5,128.13
+TXN-000154,2024-03-26,2024-03,Q1-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,Central,General Trade,Jessica Taylor,154,7.99,1230.46,0,1230.46,539,691.46
+TXN-000155,2025-10-23,2025-10,Q4-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,Modern Trade,David Smith,446,3.49,1556.54,0,1556.54,624.4,932.14
+TXN-000156,2025-02-19,2025-02,Q1-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,South,Direct to Consumer,Emily Davis,194,14.99,2908.06,0,2908.06,1261,1647.06
+TXN-000157,2025-07-09,2025-07,Q3-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,Central,Direct to Consumer,Robert Johnson,31,3.99,123.69,0,123.69,49.6,74.09
+TXN-000158,2025-09-17,2025-09,Q3-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,General Trade,Jessica Taylor,55,1.99,109.45,0,109.45,44,65.45
+TXN-000159,2025-04-06,2025-04,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Jessica Taylor,290,3.49,1012.1,15,860.28,464,396.28
+TXN-000160,2025-02-26,2025-02,Q1-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,Central,E-Commerce,Emily Davis,423,9.99,4225.77,20,3380.62,2115,1265.62
+TXN-000161,2024-02-22,2024-02,Q1-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,East,General Trade,Emily Davis,160,7.99,1278.4,0,1278.4,512,766.4
+TXN-000162,2024-02-17,2024-02,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,South,E-Commerce,David Smith,116,3.49,404.84,0,404.84,185.6,219.24
+TXN-000163,2025-09-24,2025-09,Q3-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,West,General Trade,David Smith,167,9.99,1668.33,5,1584.91,835,749.91
+TXN-000164,2024-05-23,2024-05,Q2-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,West,General Trade,Amanda Ross,168,1.99,334.32,0,334.32,134.4,199.92
+TXN-000165,2024-11-02,2024-11,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,James Wilson,349,3.49,1218.01,10,1096.21,558.4,537.81
+TXN-000166,2025-10-24,2025-10,Q4-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,North,Modern Trade,James Wilson,225,8.49,1910.25,10,1719.23,765,954.23
+TXN-000167,2024-06-22,2024-06,Q2-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,West,Modern Trade,Emily Davis,244,3.49,851.56,5,808.98,341.6,467.38
+TXN-000168,2024-01-05,2024-01,Q1-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,North,Direct to Consumer,Sarah Jenkins,238,8.99,2139.62,10,1925.66,833,1092.66
+TXN-000169,2024-03-16,2024-03,Q1-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,South,Direct to Consumer,Jessica Taylor,41,8.49,348.09,10,313.28,139.4,173.88
+TXN-000170,2025-11-05,2025-11,Q4-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,Central,General Trade,Robert Johnson,73,7.99,583.27,5,554.11,255.5,298.61
+TXN-000171,2025-05-09,2025-05,Q2-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,South,Direct to Consumer,David Smith,44,7.99,351.56,10,316.4,154,162.4
+TXN-000172,2024-07-18,2024-07,Q3-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,Modern Trade,Jessica Taylor,317,12.5,3962.5,15,3368.13,1585,1783.13
+TXN-000173,2024-07-20,2024-07,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,South,Direct to Consumer,Emily Davis,12,3.49,41.88,10,37.69,19.2,18.49
+TXN-000174,2024-09-21,2024-09,Q3-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,East,General Trade,James Wilson,78,14.99,1169.22,0,1169.22,507,662.22
+TXN-000175,2024-04-15,2024-04,Q2-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,E-Commerce,David Smith,133,9.99,1328.67,10,1195.8,665,530.8
+TXN-000176,2025-06-28,2025-06,Q2-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,E-Commerce,Emily Davis,291,2.99,870.09,5,826.59,349.2,477.39
+TXN-000177,2024-07-04,2024-07,Q3-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,South,Modern Trade,James Wilson,257,6.25,1606.25,10,1445.63,642.5,803.13
+TXN-000178,2024-08-03,2024-08,Q3-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,North,Direct to Consumer,Michael Chang,50,2.99,149.5,0,149.5,60,89.5
+TXN-000179,2024-11-12,2024-11,Q4-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,Central,Direct to Consumer,Sarah Jenkins,26,12.5,325,0,325,130,195
+TXN-000180,2024-08-13,2024-08,Q3-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,East,E-Commerce,James Wilson,105,1.99,208.95,10,188.06,84,104.06
+TXN-000181,2025-04-26,2025-04,Q2-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,Central,General Trade,Michael Chang,100,4.25,425,0,425,180,245
+TXN-000182,2025-11-19,2025-11,Q4-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,West,Modern Trade,Amanda Ross,355,4.99,1771.45,10,1594.31,816.5,777.81
+TXN-000183,2024-09-26,2024-09,Q3-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,E-Commerce,Emily Davis,145,4.99,723.55,10,651.19,333.5,317.69
+TXN-000184,2024-04-17,2024-04,Q2-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,West,Modern Trade,Sarah Jenkins,134,4.5,603,15,512.55,241.2,271.35
+TXN-000185,2024-01-14,2024-01,Q1-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,East,E-Commerce,Sarah Jenkins,30,1.99,59.7,10,53.73,24,29.73
+TXN-000186,2025-05-04,2025-05,Q2-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,General Trade,Amanda Ross,190,3.99,758.1,0,758.1,304,454.1
+TXN-000187,2025-04-20,2025-04,Q2-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,West,Modern Trade,Michael Chang,346,1.99,688.54,15,585.26,276.8,308.46
+TXN-000188,2025-01-12,2025-01,Q1-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,West,Modern Trade,Emily Davis,383,9.99,3826.17,10,3443.55,1915,1528.55
+TXN-000189,2024-08-01,2024-08,Q3-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,East,E-Commerce,Amanda Ross,147,3.99,586.53,20,469.22,235.2,234.02
+TXN-000190,2024-02-25,2024-02,Q1-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,North,General Trade,James Wilson,556,8.99,4998.44,0,4998.44,1946,3052.44
+TXN-000191,2024-05-09,2024-05,Q2-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,Central,E-Commerce,James Wilson,113,6.25,706.25,25,529.69,282.5,247.19
+TXN-000192,2024-10-01,2024-10,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,David Smith,688,3.49,2401.12,5,2281.06,1100.8,1180.26
+TXN-000193,2025-04-23,2025-04,Q2-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,East,General Trade,Sarah Jenkins,174,2.99,520.26,0,520.26,208.8,311.46
+TXN-000194,2024-02-23,2024-02,Q1-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,Direct to Consumer,David Smith,380,7.99,3036.2,0,3036.2,1216,1820.2
+TXN-000195,2024-01-10,2024-01,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,East,Direct to Consumer,Emily Davis,34,3.49,118.66,0,118.66,54.4,64.26
+TXN-000196,2024-05-12,2024-05,Q2-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,Central,E-Commerce,Sarah Jenkins,35,1.99,69.65,10,62.69,28,34.69
+TXN-000197,2024-12-01,2024-12,Q4-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,South,E-Commerce,Sarah Jenkins,21,3.99,83.79,10,75.41,33.6,41.81
+TXN-000198,2025-03-07,2025-03,Q1-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,General Trade,Robert Johnson,62,3.49,216.38,0,216.38,86.8,129.58
+TXN-000199,2025-06-27,2025-06,Q2-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,East,General Trade,Robert Johnson,90,8.99,809.1,0,809.1,405,404.1
+TXN-000200,2024-11-15,2024-11,Q4-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,South,Modern Trade,Robert Johnson,144,1.99,286.56,0,286.56,115.2,171.36
+TXN-000201,2025-09-08,2025-09,Q3-2025,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,Central,Modern Trade,James Wilson,131,3.49,457.19,5,434.33,209.6,224.73
+TXN-000202,2025-03-28,2025-03,Q1-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,South,Modern Trade,Emily Davis,293,8.99,2634.07,15,2238.96,1025.5,1213.46
+TXN-000203,2024-02-02,2024-02,Q1-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,Modern Trade,David Smith,307,8.99,2759.93,0,2759.93,1381.5,1378.43
+TXN-000204,2025-05-26,2025-05,Q2-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,South,Direct to Consumer,Emily Davis,319,3.99,1272.81,10,1145.53,510.4,635.13
+TXN-000205,2025-06-15,2025-06,Q2-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,Central,Direct to Consumer,Amanda Ross,14,14.99,209.86,0,209.86,91,118.86
+TXN-000206,2024-02-26,2024-02,Q1-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,South,General Trade,Jessica Taylor,108,2.99,322.92,5,306.77,129.6,177.17
+TXN-000207,2024-01-10,2024-01,Q1-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,Central,E-Commerce,James Wilson,150,12.5,1875,0,1875,750,1125
+TXN-000208,2025-05-04,2025-05,Q2-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,General Trade,Emily Davis,363,7.99,2900.37,0,2900.37,1161.6,1738.77
+TXN-000209,2024-05-29,2024-05,Q2-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,East,E-Commerce,Amanda Ross,42,1.99,83.58,20,66.86,33.6,33.26
+TXN-000210,2024-01-16,2024-01,Q1-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,East,Modern Trade,Michael Chang,305,9.99,3046.95,5,2894.6,1525,1369.6
+TXN-000211,2024-10-10,2024-10,Q4-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,South,Modern Trade,Michael Chang,286,1.99,569.14,5,540.68,228.8,311.88
+TXN-000212,2025-01-26,2025-01,Q1-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,North,Modern Trade,Emily Davis,550,8.99,4944.5,10,4450.05,1925,2525.05
+TXN-000213,2024-05-25,2024-05,Q2-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Robert Johnson,357,3.49,1245.93,25,934.45,571.2,363.25
+TXN-000214,2024-07-25,2024-07,Q3-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,Modern Trade,David Smith,447,3.99,1783.53,5,1694.35,804.6,889.75
+TXN-000215,2025-12-30,2025-12,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,Direct to Consumer,Sarah Jenkins,37,1.99,73.63,5,69.95,29.6,40.35
+TXN-000216,2024-08-28,2024-08,Q3-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,Central,Direct to Consumer,James Wilson,25,1.99,49.75,5,47.26,20,27.26
+TXN-000217,2025-04-21,2025-04,Q2-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,South,E-Commerce,Sarah Jenkins,150,2.99,448.5,15,381.22,180,201.22
+TXN-000218,2024-05-17,2024-05,Q2-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,East,Direct to Consumer,Robert Johnson,37,8.99,332.63,0,332.63,166.5,166.13
+TXN-000219,2024-12-14,2024-12,Q4-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,South,Direct to Consumer,Robert Johnson,14,2.99,41.86,0,41.86,16.8,25.06
+TXN-000220,2024-01-06,2024-01,Q1-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,E-Commerce,Sarah Jenkins,364,3.99,1452.36,0,1452.36,655.2,797.16
+TXN-000221,2025-12-29,2025-12,Q4-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,East,Modern Trade,Robert Johnson,493,3.99,1967.07,0,1967.07,887.4,1079.67
+TXN-000222,2025-09-30,2025-09,Q3-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Jessica Taylor,267,3.49,931.83,0,931.83,427.2,504.63
+TXN-000223,2025-07-14,2025-07,Q3-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,West,General Trade,Emily Davis,435,12.5,5437.5,0,5437.5,2175,3262.5
+TXN-000224,2024-04-12,2024-04,Q2-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,East,Modern Trade,Michael Chang,413,4.25,1755.25,10,1579.73,743.4,836.33
+TXN-000225,2025-02-17,2025-02,Q1-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Robert Johnson,319,3.49,1113.31,15,946.31,510.4,435.91
+TXN-000226,2024-09-13,2024-09,Q3-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,Direct to Consumer,Robert Johnson,11,7.99,87.89,5,83.5,35.2,48.3
+TXN-000227,2025-05-12,2025-05,Q2-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,Modern Trade,Emily Davis,576,8.99,5178.24,15,4401.5,2592,1809.5
+TXN-000228,2024-03-30,2024-03,Q1-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,South,E-Commerce,Michael Chang,90,3.49,314.1,20,251.28,144,107.28
+TXN-000229,2025-03-31,2025-03,Q1-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,West,General Trade,Amanda Ross,109,12.5,1362.5,0,1362.5,545,817.5
+TXN-000230,2024-02-09,2024-02,Q1-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,E-Commerce,Amanda Ross,388,4.99,1936.12,20,1548.9,892.4,656.5
+TXN-000231,2024-10-12,2024-10,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Michael Chang,204,3.49,711.96,0,711.96,326.4,385.56
+TXN-000232,2024-07-10,2024-07,Q3-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,Modern Trade,Jessica Taylor,357,12.5,4462.5,10,4016.25,1785,2231.25
+TXN-000233,2025-11-03,2025-11,Q4-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,North,Modern Trade,Amanda Ross,368,8.99,3308.32,5,3142.9,1288,1854.9
+TXN-000234,2025-05-02,2025-05,Q2-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,South,E-Commerce,Emily Davis,316,6.25,1975,20,1580,790,790
+TXN-000235,2024-07-05,2024-07,Q3-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,West,Direct to Consumer,Sarah Jenkins,35,4.5,157.5,0,157.5,63,94.5
+TXN-000236,2024-09-25,2024-09,Q3-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,Central,Direct to Consumer,Michael Chang,38,7.99,303.62,10,273.26,121.6,151.66
+TXN-000237,2025-06-02,2025-06,Q2-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,North,E-Commerce,Amanda Ross,131,7.99,1046.69,0,1046.69,458.5,588.19
+TXN-000238,2025-12-18,2025-12,Q4-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,Central,Modern Trade,Amanda Ross,177,7.99,1414.23,10,1272.81,566.4,706.41
+TXN-000239,2024-12-02,2024-12,Q4-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,Direct to Consumer,David Smith,40,14.99,599.6,0,599.6,260,339.6
+TXN-000240,2025-07-14,2025-07,Q3-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,East,General Trade,Emily Davis,404,6.25,2525,5,2398.75,1010,1388.75
+TXN-000241,2024-07-24,2024-07,Q3-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,East,Modern Trade,Robert Johnson,292,3.49,1019.08,0,1019.08,467.2,551.88
+TXN-000242,2024-11-19,2024-11,Q4-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,East,Direct to Consumer,Robert Johnson,7,9.99,69.93,10,62.94,35,27.94
+TXN-000243,2025-10-02,2025-10,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Robert Johnson,270,3.49,942.3,0,942.3,432,510.3
+TXN-000244,2024-10-17,2024-10,Q4-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,Central,Modern Trade,David Smith,132,8.49,1120.68,10,1008.61,448.8,559.81
+TXN-000245,2024-04-01,2024-04,Q2-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,East,E-Commerce,Michael Chang,83,2.99,248.17,15,210.94,99.6,111.34
+TXN-000246,2024-06-28,2024-06,Q2-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,Modern Trade,Amanda Ross,305,2.99,911.95,15,775.16,366,409.16
+TXN-000247,2024-06-22,2024-06,Q2-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,Direct to Consumer,Sarah Jenkins,19,4.99,94.81,0,94.81,43.7,51.11
+TXN-000248,2025-08-06,2025-08,Q3-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,Central,General Trade,Emily Davis,368,3.99,1468.32,5,1394.9,662.4,732.5
+TXN-000249,2025-09-22,2025-09,Q3-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,General Trade,James Wilson,410,3.49,1430.9,5,1359.36,656,703.36
+TXN-000250,2025-03-28,2025-03,Q1-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,East,E-Commerce,David Smith,140,4.25,595,15,505.75,252,253.75
+TXN-000251,2025-05-25,2025-05,Q2-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,Central,Modern Trade,Amanda Ross,235,7.99,1877.65,0,1877.65,752,1125.65
+TXN-000252,2025-08-04,2025-08,Q3-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Emily Davis,429,3.49,1497.21,20,1197.77,686.4,511.37
+TXN-000253,2024-06-01,2024-06,Q2-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,Central,Direct to Consumer,Robert Johnson,22,7.99,175.78,0,175.78,77,98.78
+TXN-000254,2025-05-16,2025-05,Q2-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,General Trade,James Wilson,122,2.99,364.78,5,346.54,146.4,200.14
+TXN-000255,2024-10-10,2024-10,Q4-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,North,E-Commerce,Robert Johnson,29,8.49,246.21,5,233.9,98.6,135.3
+TXN-000256,2025-05-28,2025-05,Q2-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,West,Modern Trade,Emily Davis,592,7.99,4730.08,0,4730.08,1894.4,2835.68
+TXN-000257,2024-12-23,2024-12,Q4-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,Central,General Trade,Sarah Jenkins,63,1.99,125.37,0,125.37,50.4,74.97
+TXN-000258,2024-02-07,2024-02,Q1-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,East,General Trade,Sarah Jenkins,100,4.99,499,5,474.05,230,244.05
+TXN-000259,2025-07-30,2025-07,Q3-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,West,E-Commerce,David Smith,89,3.99,355.11,0,355.11,160.2,194.91
+TXN-000260,2025-07-13,2025-07,Q3-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,East,Direct to Consumer,Emily Davis,167,3.99,666.33,5,633.01,267.2,365.81
+TXN-000261,2025-12-20,2025-12,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,South,General Trade,James Wilson,133,1.99,264.67,0,264.67,106.4,158.27
+TXN-000262,2025-05-29,2025-05,Q2-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,Modern Trade,Amanda Ross,291,8.99,2616.09,5,2485.29,1018.5,1466.79
+TXN-000263,2025-06-30,2025-06,Q2-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,North,Direct to Consumer,Robert Johnson,35,8.49,297.15,0,297.15,119,178.15
+TXN-000264,2024-04-23,2024-04,Q2-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,Direct to Consumer,Robert Johnson,1,2.99,2.99,0,2.99,1.2,1.79
+TXN-000265,2024-07-14,2024-07,Q3-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,Central,General Trade,James Wilson,169,7.99,1350.31,0,1350.31,540.8,809.51
+TXN-000266,2025-02-28,2025-02,Q1-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,South,General Trade,Amanda Ross,66,9.99,659.34,5,626.37,330,296.37
+TXN-000267,2024-08-15,2024-08,Q3-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,South,E-Commerce,Emily Davis,62,8.49,526.38,15,447.42,210.8,236.62
+TXN-000268,2024-05-19,2024-05,Q2-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,East,Direct to Consumer,James Wilson,14,14.99,209.86,10,188.87,91,97.87
+TXN-000269,2024-06-17,2024-06,Q2-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,General Trade,Amanda Ross,167,4.25,709.75,0,709.75,300.6,409.15
+TXN-000270,2024-08-01,2024-08,Q3-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,General Trade,Robert Johnson,115,8.99,1033.85,5,982.16,402.5,579.66
+TXN-000271,2025-12-22,2025-12,Q4-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,Direct to Consumer,Amanda Ross,6,14.99,89.94,10,80.95,39,41.95
+TXN-000272,2024-08-04,2024-08,Q3-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,North,Direct to Consumer,Robert Johnson,30,1.99,59.7,5,56.72,24,32.72
+TXN-000273,2024-12-22,2024-12,Q4-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,Direct to Consumer,Amanda Ross,9,3.49,31.41,5,29.84,12.6,17.24
+TXN-000274,2024-10-27,2024-10,Q4-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,South,E-Commerce,Robert Johnson,133,8.49,1129.17,15,959.79,452.2,507.59
+TXN-000275,2025-11-23,2025-11,Q4-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,North,Direct to Consumer,Robert Johnson,43,8.99,386.57,10,347.91,193.5,154.41
+TXN-000276,2025-02-18,2025-02,Q1-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,North,Direct to Consumer,Emily Davis,177,8.49,1502.73,0,1502.73,601.8,900.93
+TXN-000277,2025-05-06,2025-05,Q2-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,East,Direct to Consumer,James Wilson,31,14.99,464.69,0,464.69,201.5,263.19
+TXN-000278,2024-02-26,2024-02,Q1-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,South,Direct to Consumer,Jessica Taylor,28,8.49,237.72,5,225.83,95.2,130.63
+TXN-000279,2025-05-25,2025-05,Q2-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,North,General Trade,Robert Johnson,121,7.99,966.79,0,966.79,423.5,543.29
+TXN-000280,2024-06-03,2024-06,Q2-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,Central,General Trade,Emily Davis,165,7.99,1318.35,5,1252.43,577.5,674.93
+TXN-000281,2025-09-26,2025-09,Q3-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,Central,Direct to Consumer,Robert Johnson,36,2.99,107.64,10,96.88,43.2,53.68
+TXN-000282,2025-04-11,2025-04,Q2-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,East,General Trade,Sarah Jenkins,195,1.99,388.05,0,388.05,156,232.05
+TXN-000283,2025-03-25,2025-03,Q1-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,West,General Trade,Sarah Jenkins,53,8.99,476.47,5,452.65,238.5,214.15
+TXN-000284,2025-02-07,2025-02,Q1-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,East,General Trade,Emily Davis,251,1.99,499.49,0,499.49,200.8,298.69
+TXN-000285,2024-01-21,2024-01,Q1-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,East,Modern Trade,James Wilson,438,3.49,1528.62,0,1528.62,700.8,827.82
+TXN-000286,2025-12-05,2025-12,Q4-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,North,Direct to Consumer,Emily Davis,346,8.49,2937.54,10,2643.79,1176.4,1467.39
+TXN-000287,2024-01-06,2024-01,Q1-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,South,General Trade,Amanda Ross,145,1.99,288.55,5,274.12,116,158.12
+TXN-000288,2025-03-06,2025-03,Q1-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Emily Davis,402,3.49,1402.98,0,1402.98,643.2,759.78
+TXN-000289,2024-08-18,2024-08,Q3-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,North,General Trade,James Wilson,165,2.99,493.35,5,468.68,198,270.68
+TXN-000290,2024-11-01,2024-11,Q4-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,Modern Trade,Sarah Jenkins,282,4.25,1198.5,10,1078.65,507.6,571.05
+TXN-000291,2024-08-19,2024-08,Q3-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,Modern Trade,Amanda Ross,353,2.99,1055.47,15,897.15,423.6,473.55
+TXN-000292,2024-02-14,2024-02,Q1-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,East,Direct to Consumer,Amanda Ross,21,3.49,73.29,0,73.29,29.4,43.89
+TXN-000293,2025-10-25,2025-10,Q4-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,Central,General Trade,Amanda Ross,164,3.99,654.36,5,621.64,295.2,326.44
+TXN-000294,2025-04-21,2025-04,Q2-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,Direct to Consumer,Emily Davis,286,1.99,569.14,10,512.23,228.8,283.43
+TXN-000295,2025-08-17,2025-08,Q3-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,South,Direct to Consumer,David Smith,40,6.25,250,0,250,100,150
+TXN-000296,2025-03-23,2025-03,Q1-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,West,General Trade,Emily Davis,448,3.99,1787.52,5,1698.14,716.8,981.34
+TXN-000297,2025-11-12,2025-11,Q4-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,General Trade,Jessica Taylor,109,4.25,463.25,5,440.09,196.2,243.89
+TXN-000298,2024-02-28,2024-02,Q1-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,General Trade,James Wilson,62,8.99,557.38,0,557.38,217,340.38
+TXN-000299,2025-02-02,2025-02,Q1-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,West,E-Commerce,James Wilson,36,4.99,179.64,0,179.64,82.8,96.84
+TXN-000300,2025-07-19,2025-07,Q3-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,East,E-Commerce,Emily Davis,418,4.99,2085.82,0,2085.82,961.4,1124.42
+TXN-000301,2024-07-07,2024-07,Q3-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,E-Commerce,David Smith,147,9.99,1468.53,25,1101.4,735,366.4
+TXN-000302,2025-03-26,2025-03,Q1-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,Central,General Trade,Emily Davis,268,7.99,2141.32,0,2141.32,857.6,1283.72
+TXN-000303,2024-12-17,2024-12,Q4-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,South,General Trade,Jessica Taylor,100,1.99,199,0,199,80,119
+TXN-000304,2024-05-08,2024-05,Q2-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,Central,E-Commerce,Amanda Ross,27,7.99,215.73,20,172.58,86.4,86.18
+TXN-000305,2025-10-14,2025-10,Q4-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,East,General Trade,David Smith,166,3.99,662.34,0,662.34,298.8,363.54
+TXN-000306,2025-10-21,2025-10,Q4-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,North,E-Commerce,David Smith,72,2.99,215.28,25,161.46,86.4,75.06
+TXN-000307,2024-05-18,2024-05,Q2-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,West,Direct to Consumer,James Wilson,41,7.99,327.59,10,294.83,131.2,163.63
+TXN-000308,2025-08-03,2025-08,Q3-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,Central,E-Commerce,Emily Davis,363,12.5,4537.5,10,4083.75,1815,2268.75
+TXN-000309,2025-05-04,2025-05,Q2-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,E-Commerce,David Smith,39,12.5,487.5,15,414.38,195,219.38
+TXN-000310,2025-05-21,2025-05,Q2-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,South,General Trade,Michael Chang,83,12.5,1037.5,0,1037.5,415,622.5
+TXN-000311,2024-08-22,2024-08,Q3-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,Central,E-Commerce,Emily Davis,109,3.99,434.91,20,347.93,174.4,173.53
+TXN-000312,2025-03-18,2025-03,Q1-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,Central,Direct to Consumer,Emily Davis,188,2.99,562.12,5,534.01,225.6,308.41
+TXN-000313,2024-03-19,2024-03,Q1-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,Central,Modern Trade,Amanda Ross,242,14.99,3627.58,5,3446.2,1573,1873.2
+TXN-000314,2025-09-14,2025-09,Q3-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,East,Direct to Consumer,Robert Johnson,45,6.25,281.25,5,267.19,112.5,154.69
+TXN-000315,2025-04-15,2025-04,Q2-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,E-Commerce,Emily Davis,432,3.99,1723.68,25,1292.76,691.2,601.56
+TXN-000316,2024-10-30,2024-10,Q4-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,West,E-Commerce,James Wilson,82,12.5,1025,0,1025,410,615
+TXN-000317,2025-05-16,2025-05,Q2-2025,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,East,Direct to Consumer,Emily Davis,179,3.49,624.71,10,562.24,286.4,275.84
+TXN-000318,2025-12-11,2025-12,Q4-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,Central,Direct to Consumer,Robert Johnson,46,3.99,183.54,10,165.19,82.8,82.39
+TXN-000319,2025-06-19,2025-06,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,North,General Trade,Jessica Taylor,91,3.49,317.59,0,317.59,145.6,171.99
+TXN-000320,2024-02-13,2024-02,Q1-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,East,Modern Trade,Jessica Taylor,245,14.99,3672.55,15,3121.67,1592.5,1529.17
+TXN-000321,2025-10-13,2025-10,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Michael Chang,329,3.49,1148.21,20,918.57,526.4,392.17
+TXN-000322,2024-11-27,2024-11,Q4-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,North,E-Commerce,Michael Chang,70,4.5,315,10,283.5,126,157.5
+TXN-000323,2025-10-28,2025-10,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,Central,General Trade,Emily Davis,427,3.49,1490.23,0,1490.23,683.2,807.03
+TXN-000324,2025-08-12,2025-08,Q3-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,South,Modern Trade,Emily Davis,599,7.99,4786.01,0,4786.01,2096.5,2689.51
+TXN-000325,2024-03-28,2024-03,Q1-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,South,E-Commerce,James Wilson,129,14.99,1933.71,10,1740.34,838.5,901.84
+TXN-000326,2025-12-13,2025-12,Q4-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,Central,Modern Trade,Michael Chang,493,4.25,2095.25,0,2095.25,887.4,1207.85
+TXN-000327,2024-12-12,2024-12,Q4-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,Central,E-Commerce,Emily Davis,148,7.99,1182.52,25,886.89,518,368.89
+TXN-000328,2025-09-20,2025-09,Q3-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,East,Direct to Consumer,Emily Davis,215,7.99,1717.85,0,1717.85,688,1029.85
+TXN-000329,2025-08-01,2025-08,Q3-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,East,E-Commerce,Emily Davis,336,4.25,1428,10,1285.2,604.8,680.4
+TXN-000330,2025-01-05,2025-01,Q1-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,North,Direct to Consumer,Sarah Jenkins,35,6.25,218.75,10,196.88,87.5,109.38
+TXN-000331,2024-02-17,2024-02,Q1-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,West,Modern Trade,Sarah Jenkins,422,7.99,3371.78,15,2866.01,1350.4,1515.61
+TXN-000332,2025-08-07,2025-08,Q3-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,North,General Trade,Emily Davis,360,2.99,1076.4,0,1076.4,432,644.4
+TXN-000333,2025-05-14,2025-05,Q2-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,General Trade,Amanda Ross,107,3.99,426.93,5,405.58,171.2,234.38
+TXN-000334,2024-04-06,2024-04,Q2-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,General Trade,Amanda Ross,115,4.25,488.75,0,488.75,207,281.75
+TXN-000335,2024-06-26,2024-06,Q2-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,South,General Trade,Michael Chang,122,14.99,1828.78,5,1737.34,793,944.34
+TXN-000336,2025-08-11,2025-08,Q3-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,East,Direct to Consumer,Emily Davis,299,4.5,1345.5,5,1278.22,538.2,740.02
+TXN-000337,2025-10-12,2025-10,Q4-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,South,Direct to Consumer,Emily Davis,213,3.99,849.87,0,849.87,340.8,509.07
+TXN-000338,2024-09-29,2024-09,Q3-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,North,Direct to Consumer,Amanda Ross,39,7.99,311.61,10,280.45,136.5,143.95
+TXN-000339,2025-05-31,2025-05,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Jessica Taylor,365,3.49,1273.85,25,955.39,584,371.39
+TXN-000340,2025-03-22,2025-03,Q1-2025,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,South,General Trade,Emily Davis,380,3.49,1326.2,5,1259.89,608,651.89
+TXN-000341,2025-12-19,2025-12,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,E-Commerce,Jessica Taylor,133,1.99,264.67,10,238.2,106.4,131.8
+TXN-000342,2025-11-22,2025-11,Q4-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,E-Commerce,James Wilson,61,9.99,609.39,15,517.98,305,212.98
+TXN-000343,2025-12-30,2025-12,Q4-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,Direct to Consumer,Michael Chang,48,3.49,167.52,10,150.77,67.2,83.57
+TXN-000344,2025-10-27,2025-10,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,West,General Trade,Emily Davis,281,1.99,559.19,5,531.23,224.8,306.43
+TXN-000345,2024-07-08,2024-07,Q3-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,South,Direct to Consumer,Amanda Ross,39,3.99,155.61,10,140.05,62.4,77.65
+TXN-000346,2025-09-14,2025-09,Q3-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,South,Modern Trade,Robert Johnson,445,8.49,3778.05,10,3400.25,1513,1887.25
+TXN-000347,2024-06-09,2024-06,Q2-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,North,Modern Trade,Amanda Ross,389,8.99,3497.11,10,3147.4,1361.5,1785.9
+TXN-000348,2024-02-28,2024-02,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Robert Johnson,306,3.49,1067.94,0,1067.94,489.6,578.34
+TXN-000349,2025-09-07,2025-09,Q3-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,West,Direct to Consumer,James Wilson,30,6.25,187.5,0,187.5,75,112.5
+TXN-000350,2025-06-14,2025-06,Q2-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,Central,E-Commerce,Emily Davis,313,3.99,1248.87,10,1123.98,563.4,560.58
+TXN-000351,2025-11-30,2025-11,Q4-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,North,Direct to Consumer,Jessica Taylor,8,1.99,15.92,10,14.33,6.4,7.93
+TXN-000352,2025-10-27,2025-10,Q4-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,General Trade,Emily Davis,399,3.49,1392.51,0,1392.51,558.6,833.91
+TXN-000353,2024-09-03,2024-09,Q3-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,Central,E-Commerce,Sarah Jenkins,127,3.49,443.23,10,398.91,203.2,195.71
+TXN-000354,2025-02-09,2025-02,Q1-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,E-Commerce,Jessica Taylor,94,1.99,187.06,15,159,75.2,83.8
+TXN-000355,2025-10-12,2025-10,Q4-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,East,Modern Trade,Amanda Ross,200,8.99,1798,0,1798,900,898
+TXN-000356,2025-10-01,2025-10,Q4-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,Modern Trade,Emily Davis,477,4.99,2380.23,5,2261.22,1097.1,1164.12
+TXN-000357,2025-05-18,2025-05,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Michael Chang,314,3.49,1095.86,20,876.69,502.4,374.29
+TXN-000358,2025-03-01,2025-03,Q1-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,West,E-Commerce,Emily Davis,434,1.99,863.66,20,690.93,347.2,343.73
+TXN-000359,2025-11-01,2025-11,Q4-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,E-Commerce,Sarah Jenkins,80,9.99,799.2,5,759.24,400,359.24
+TXN-000360,2025-06-12,2025-06,Q2-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,South,Direct to Consumer,Emily Davis,224,9.99,2237.76,5,2125.87,1120,1005.87
+TXN-000361,2024-02-19,2024-02,Q1-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,General Trade,David Smith,112,3.49,390.88,0,390.88,156.8,234.08
+TXN-000362,2025-03-09,2025-03,Q1-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,East,Direct to Consumer,Sarah Jenkins,20,4.25,85,5,80.75,36,44.75
+TXN-000363,2024-04-27,2024-04,Q2-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Michael Chang,202,3.49,704.98,10,634.48,323.2,311.28
+TXN-000364,2024-10-21,2024-10,Q4-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,North,E-Commerce,James Wilson,40,3.49,139.6,10,125.64,64,61.64
+TXN-000365,2024-06-20,2024-06,Q2-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,North,Direct to Consumer,Emily Davis,8,8.49,67.92,0,67.92,27.2,40.72
+TXN-000366,2025-06-21,2025-06,Q2-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,Central,General Trade,Sarah Jenkins,63,14.99,944.37,5,897.15,409.5,487.65
+TXN-000367,2025-12-26,2025-12,Q4-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,Central,E-Commerce,David Smith,88,4.25,374,10,336.6,158.4,178.2
+TXN-000368,2025-08-21,2025-08,Q3-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,East,Direct to Consumer,Emily Davis,304,3.49,1060.96,0,1060.96,486.4,574.56
+TXN-000369,2025-02-26,2025-02,Q1-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,North,Modern Trade,Robert Johnson,301,8.99,2705.99,10,2435.39,1053.5,1381.89
+TXN-000370,2025-08-20,2025-08,Q3-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,North,Modern Trade,Emily Davis,718,1.99,1428.82,0,1428.82,574.4,854.42
+TXN-000371,2025-11-10,2025-11,Q4-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,E-Commerce,Emily Davis,346,2.99,1034.54,25,775.9,415.2,360.7
+TXN-000372,2025-01-04,2025-01,Q1-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,Central,Modern Trade,Emily Davis,644,12.5,8050,15,6842.5,3220,3622.5
+TXN-000373,2025-12-26,2025-12,Q4-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,East,Direct to Consumer,Michael Chang,25,8.49,212.25,0,212.25,85,127.25
+TXN-000374,2024-10-14,2024-10,Q4-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,Direct to Consumer,Robert Johnson,48,8.99,431.52,10,388.37,216,172.37
+TXN-000375,2024-10-03,2024-10,Q4-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,East,Modern Trade,Jessica Taylor,269,7.99,2149.31,5,2041.84,860.8,1181.04
+TXN-000376,2025-01-09,2025-01,Q1-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,Central,Modern Trade,Emily Davis,338,12.5,4225,0,4225,1690,2535
+TXN-000377,2024-04-29,2024-04,Q2-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,South,General Trade,Michael Chang,135,1.99,268.65,0,268.65,108,160.65
+TXN-000378,2024-07-19,2024-07,Q3-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,Central,Modern Trade,Michael Chang,116,12.5,1450,15,1232.5,580,652.5
+TXN-000379,2025-10-24,2025-10,Q4-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,East,E-Commerce,Michael Chang,137,14.99,2053.63,0,2053.63,890.5,1163.13
+TXN-000380,2024-10-01,2024-10,Q4-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,South,General Trade,Jessica Taylor,78,4.5,351,5,333.45,140.4,193.05
+TXN-000381,2025-08-25,2025-08,Q3-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,East,Modern Trade,Robert Johnson,374,8.99,3362.26,15,2857.92,1683,1174.92
+TXN-000382,2025-03-01,2025-03,Q1-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,Direct to Consumer,Emily Davis,326,4.99,1626.74,0,1626.74,749.8,876.94
+TXN-000383,2025-02-27,2025-02,Q1-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,South,Direct to Consumer,James Wilson,36,3.49,125.64,5,119.36,57.6,61.76
+TXN-000384,2025-10-19,2025-10,Q4-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,South,General Trade,Emily Davis,443,6.25,2768.75,0,2768.75,1107.5,1661.25
+TXN-000385,2024-03-04,2024-03,Q1-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,Central,Direct to Consumer,Jessica Taylor,27,3.99,107.73,5,102.34,48.6,53.74
+TXN-000386,2024-03-12,2024-03,Q1-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,Central,Direct to Consumer,Sarah Jenkins,2,1.99,3.98,0,3.98,1.6,2.38
+TXN-000387,2025-02-03,2025-02,Q1-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,East,Direct to Consumer,Amanda Ross,24,3.49,83.76,10,75.38,33.6,41.78
+TXN-000388,2024-07-31,2024-07,Q3-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,North,Direct to Consumer,Michael Chang,43,3.49,150.07,10,135.06,68.8,66.26
+TXN-000389,2024-04-02,2024-04,Q2-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,East,Modern Trade,Jessica Taylor,302,7.99,2412.98,10,2171.68,1057,1114.68
+TXN-000390,2024-06-17,2024-06,Q2-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,Central,Modern Trade,Amanda Ross,337,4.5,1516.5,5,1440.67,606.6,834.07
+TXN-000391,2024-02-09,2024-02,Q1-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,East,Modern Trade,David Smith,474,8.49,4024.26,15,3420.62,1611.6,1809.02
+TXN-000392,2025-09-02,2025-09,Q3-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,E-Commerce,Emily Davis,230,4.99,1147.7,10,1032.93,529,503.93
+TXN-000393,2025-11-15,2025-11,Q4-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,Central,General Trade,Amanda Ross,119,3.99,474.81,0,474.81,190.4,284.41
+TXN-000394,2024-09-30,2024-09,Q3-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,East,General Trade,Amanda Ross,195,7.99,1558.05,5,1480.15,682.5,797.65
+TXN-000395,2024-07-01,2024-07,Q3-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,South,Direct to Consumer,Sarah Jenkins,43,8.99,386.57,0,386.57,193.5,193.07
+TXN-000396,2025-12-24,2025-12,Q4-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,General Trade,Emily Davis,253,3.99,1009.47,5,959,404.8,554.2
+TXN-000397,2025-09-03,2025-09,Q3-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,E-Commerce,Jessica Taylor,68,4.99,339.32,15,288.42,156.4,132.02
+TXN-000398,2025-09-12,2025-09,Q3-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,South,Modern Trade,Sarah Jenkins,224,1.99,445.76,5,423.47,179.2,244.27
+TXN-000399,2024-07-20,2024-07,Q3-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,Direct to Consumer,Robert Johnson,36,2.99,107.64,0,107.64,43.2,64.44
+TXN-000400,2024-10-28,2024-10,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,South,Direct to Consumer,Sarah Jenkins,35,3.49,122.15,0,122.15,56,66.15
+TXN-000401,2024-07-22,2024-07,Q3-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,Central,General Trade,David Smith,129,7.99,1030.71,0,1030.71,412.8,617.91
+TXN-000402,2024-05-26,2024-05,Q2-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,Central,General Trade,Michael Chang,128,7.99,1022.72,0,1022.72,448,574.72
+TXN-000403,2024-12-10,2024-12,Q4-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,East,General Trade,Michael Chang,104,6.25,650,5,617.5,260,357.5
+TXN-000404,2025-06-08,2025-06,Q2-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,South,Modern Trade,Emily Davis,427,3.99,1703.73,10,1533.36,683.2,850.16
+TXN-000405,2024-08-12,2024-08,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Jessica Taylor,176,3.49,614.24,5,583.53,281.6,301.93
+TXN-000406,2025-02-12,2025-02,Q1-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,West,Modern Trade,Michael Chang,156,6.25,975,5,926.25,390,536.25
+TXN-000407,2025-05-19,2025-05,Q2-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,West,Direct to Consumer,Emily Davis,190,14.99,2848.1,0,2848.1,1235,1613.1
+TXN-000408,2024-01-31,2024-01,Q1-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,South,Direct to Consumer,Sarah Jenkins,29,3.49,101.21,10,91.09,46.4,44.69
+TXN-000409,2025-05-27,2025-05,Q2-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,South,Modern Trade,Robert Johnson,363,12.5,4537.5,15,3856.88,1815,2041.88
+TXN-000410,2025-08-22,2025-08,Q3-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,South,Direct to Consumer,Robert Johnson,6,2.99,17.94,0,17.94,7.2,10.74
+TXN-000411,2024-07-28,2024-07,Q3-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,Direct to Consumer,Michael Chang,24,8.99,215.76,5,204.97,108,96.97
+TXN-000412,2024-03-06,2024-03,Q1-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,Direct to Consumer,Amanda Ross,22,8.99,197.78,10,178,99,79
+TXN-000413,2025-02-09,2025-02,Q1-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,Modern Trade,James Wilson,318,3.99,1268.82,5,1205.38,508.8,696.58
+TXN-000414,2025-11-10,2025-11,Q4-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,South,Direct to Consumer,James Wilson,34,1.99,67.66,0,67.66,27.2,40.46
+TXN-000415,2025-02-08,2025-02,Q1-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,South,General Trade,Robert Johnson,188,7.99,1502.12,0,1502.12,658,844.12
+TXN-000416,2024-07-22,2024-07,Q3-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,General Trade,Amanda Ross,152,3.99,606.48,5,576.16,243.2,332.96
+TXN-000417,2024-08-07,2024-08,Q3-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,South,General Trade,Amanda Ross,195,9.99,1948.05,0,1948.05,975,973.05
+TXN-000418,2025-06-03,2025-06,Q2-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,North,Modern Trade,James Wilson,156,6.25,975,5,926.25,390,536.25
+TXN-000419,2024-05-22,2024-05,Q2-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,Central,E-Commerce,Robert Johnson,134,3.99,534.66,25,401,214.4,186.6
+TXN-000420,2025-07-15,2025-07,Q3-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Emily Davis,409,3.49,1427.41,5,1356.04,654.4,701.64
+TXN-000421,2024-10-12,2024-10,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Robert Johnson,366,3.49,1277.34,15,1085.74,585.6,500.14
+TXN-000422,2024-05-15,2024-05,Q2-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,West,Direct to Consumer,Michael Chang,22,3.99,87.78,5,83.39,35.2,48.19
+TXN-000423,2025-04-06,2025-04,Q2-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,South,Direct to Consumer,Robert Johnson,18,8.49,152.82,10,137.54,61.2,76.34
+TXN-000424,2025-10-11,2025-10,Q4-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,East,Modern Trade,Emily Davis,681,3.99,2717.19,5,2581.33,1225.8,1355.53
+TXN-000425,2024-11-29,2024-11,Q4-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,South,E-Commerce,Jessica Taylor,87,8.99,782.13,20,625.7,304.5,321.2
+TXN-000426,2024-04-12,2024-04,Q2-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,Modern Trade,Robert Johnson,306,3.99,1220.94,10,1098.85,489.6,609.25
+TXN-000427,2024-01-17,2024-01,Q1-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,Central,E-Commerce,Sarah Jenkins,148,9.99,1478.52,5,1404.59,740,664.59
+TXN-000428,2024-11-20,2024-11,Q4-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,Modern Trade,Amanda Ross,301,9.99,3006.99,5,2856.64,1505,1351.64
+TXN-000429,2024-02-10,2024-02,Q1-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,Modern Trade,David Smith,106,8.99,952.94,15,810,371,439
+TXN-000430,2024-06-22,2024-06,Q2-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,Central,Direct to Consumer,Amanda Ross,8,6.25,50,0,50,20,30
+TXN-000431,2025-09-14,2025-09,Q3-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,Direct to Consumer,Sarah Jenkins,5,3.99,19.95,10,17.95,8,9.95
+TXN-000432,2025-09-08,2025-09,Q3-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,General Trade,Emily Davis,402,3.49,1402.98,0,1402.98,562.8,840.18
+TXN-000433,2025-06-18,2025-06,Q2-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,South,E-Commerce,Sarah Jenkins,84,3.49,293.16,5,278.5,117.6,160.9
+TXN-000434,2024-12-01,2024-12,Q4-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,Central,Direct to Consumer,Robert Johnson,26,14.99,389.74,0,389.74,169,220.74
+TXN-000435,2025-07-07,2025-07,Q3-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,Direct to Consumer,James Wilson,28,2.99,83.72,5,79.53,33.6,45.93
+TXN-000436,2024-04-19,2024-04,Q2-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,East,E-Commerce,Michael Chang,63,3.49,219.87,10,197.88,100.8,97.08
+TXN-000437,2025-01-04,2025-01,Q1-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,Central,Modern Trade,David Smith,468,14.99,7015.32,0,7015.32,3042,3973.32
+TXN-000438,2025-11-11,2025-11,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,General Trade,Jessica Taylor,90,1.99,179.1,5,170.14,72,98.14
+TXN-000439,2024-05-22,2024-05,Q2-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,South,Direct to Consumer,Robert Johnson,41,3.99,163.59,5,155.41,73.8,81.61
+TXN-000440,2024-05-03,2024-05,Q2-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,East,E-Commerce,Michael Chang,86,14.99,1289.14,10,1160.23,559,601.23
+TXN-000441,2024-01-06,2024-01,Q1-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,South,General Trade,David Smith,96,6.25,600,0,600,240,360
+TXN-000442,2025-09-01,2025-09,Q3-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,Direct to Consumer,Jessica Taylor,27,3.49,94.23,5,89.52,37.8,51.72
+TXN-000443,2025-11-15,2025-11,Q4-2025,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,West,General Trade,Emily Davis,356,3.49,1242.44,5,1180.32,569.6,610.72
+TXN-000444,2024-03-07,2024-03,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,David Smith,627,3.49,2188.23,15,1860,1003.2,856.8
+TXN-000445,2024-10-30,2024-10,Q4-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,Central,General Trade,Robert Johnson,144,6.25,900,0,900,360,540
+TXN-000446,2025-07-06,2025-07,Q3-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,North,Modern Trade,David Smith,239,8.49,2029.11,0,2029.11,812.6,1216.51
+TXN-000447,2025-02-26,2025-02,Q1-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,East,Direct to Consumer,David Smith,7,2.99,20.93,10,18.84,8.4,10.44
+TXN-000448,2025-09-08,2025-09,Q3-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,Direct to Consumer,Emily Davis,169,3.99,674.31,5,640.59,304.2,336.39
+TXN-000449,2024-06-10,2024-06,Q2-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,East,E-Commerce,David Smith,73,1.99,145.27,15,123.48,58.4,65.08
+TXN-000450,2025-12-16,2025-12,Q4-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,East,Modern Trade,Jessica Taylor,437,9.99,4365.63,10,3929.07,2185,1744.07
+TXN-000451,2025-04-11,2025-04,Q2-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,East,General Trade,Sarah Jenkins,176,3.49,614.24,0,614.24,246.4,367.84
+TXN-000452,2024-06-20,2024-06,Q2-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,South,Modern Trade,James Wilson,347,12.5,4337.5,5,4120.63,1735,2385.63
+TXN-000453,2025-12-17,2025-12,Q4-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,South,General Trade,Robert Johnson,143,3.99,570.57,0,570.57,228.8,341.77
+TXN-000454,2025-08-17,2025-08,Q3-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,East,Modern Trade,Robert Johnson,200,3.99,798,15,678.3,360,318.3
+TXN-000455,2025-09-12,2025-09,Q3-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,Modern Trade,James Wilson,346,4.99,1726.54,15,1467.56,795.8,671.76
+TXN-000456,2024-06-30,2024-06,Q2-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,Modern Trade,Jessica Taylor,244,12.5,3050,5,2897.5,1220,1677.5
+TXN-000457,2025-01-04,2025-01,Q1-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,North,Direct to Consumer,Emily Davis,220,8.99,1977.8,10,1780.02,990,790.02
+TXN-000458,2024-04-16,2024-04,Q2-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,North,Modern Trade,Jessica Taylor,209,3.49,729.41,15,620,334.4,285.6
+TXN-000459,2025-05-12,2025-05,Q2-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,Modern Trade,Robert Johnson,139,4.99,693.61,0,693.61,319.7,373.91
+TXN-000460,2025-08-18,2025-08,Q3-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,West,General Trade,Emily Davis,340,8.99,3056.6,0,3056.6,1190,1866.6
+TXN-000461,2025-03-23,2025-03,Q1-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,West,General Trade,Michael Chang,89,6.25,556.25,0,556.25,222.5,333.75
+TXN-000462,2025-08-18,2025-08,Q3-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,East,Modern Trade,David Smith,178,1.99,354.22,0,354.22,142.4,211.82
+TXN-000463,2025-07-03,2025-07,Q3-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,West,Modern Trade,Robert Johnson,298,8.99,2679.02,5,2545.07,1341,1204.07
+TXN-000464,2025-01-25,2025-01,Q1-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,Modern Trade,Emily Davis,519,4.99,2589.81,0,2589.81,1193.7,1396.11
+TXN-000465,2024-07-15,2024-07,Q3-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,East,E-Commerce,Jessica Taylor,119,3.49,415.31,0,415.31,166.6,248.71
+TXN-000466,2025-08-05,2025-08,Q3-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,E-Commerce,Robert Johnson,96,8.99,863.04,20,690.43,336,354.43
+TXN-000467,2025-01-17,2025-01,Q1-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,South,Direct to Consumer,Michael Chang,25,9.99,249.75,5,237.26,125,112.26
+TXN-000468,2025-01-11,2025-01,Q1-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,Modern Trade,Emily Davis,265,12.5,3312.5,0,3312.5,1325,1987.5
+TXN-000469,2025-01-21,2025-01,Q1-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,East,Modern Trade,Emily Davis,292,8.99,2625.08,15,2231.32,1314,917.32
+TXN-000470,2025-03-24,2025-03,Q1-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,South,Direct to Consumer,Sarah Jenkins,29,12.5,362.5,0,362.5,145,217.5
+TXN-000471,2024-05-25,2024-05,Q2-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,North,Modern Trade,Jessica Taylor,258,8.99,2319.42,15,1971.51,1161,810.51
+TXN-000472,2024-07-21,2024-07,Q3-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,Modern Trade,Emily Davis,346,4.25,1470.5,15,1249.92,622.8,627.12
+TXN-000473,2024-11-25,2024-11,Q4-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,General Trade,David Smith,93,2.99,278.07,5,264.17,111.6,152.57
+TXN-000474,2024-02-08,2024-02,Q1-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,E-Commerce,Robert Johnson,140,1.99,278.6,25,208.95,112,96.95
+TXN-000475,2025-04-15,2025-04,Q2-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,West,E-Commerce,Amanda Ross,147,3.99,586.53,10,527.88,235.2,292.68
+TXN-000476,2024-05-12,2024-05,Q2-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,West,Direct to Consumer,Amanda Ross,3,3.99,11.97,10,10.77,4.8,5.97
+TXN-000477,2025-02-17,2025-02,Q1-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,North,Direct to Consumer,Emily Davis,312,3.49,1088.88,0,1088.88,499.2,589.68
+TXN-000478,2024-07-29,2024-07,Q3-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,South,Direct to Consumer,Jessica Taylor,8,2.99,23.92,10,21.53,9.6,11.93
+TXN-000479,2025-05-14,2025-05,Q2-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,Central,Direct to Consumer,Jessica Taylor,40,3.99,159.6,10,143.64,72,71.64
+TXN-000480,2025-03-22,2025-03,Q1-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Emily Davis,554,3.49,1933.46,5,1836.79,886.4,950.39
+TXN-000481,2024-11-25,2024-11,Q4-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,South,General Trade,Michael Chang,136,2.99,406.64,5,386.31,163.2,223.11
+TXN-000482,2024-02-18,2024-02,Q1-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,Modern Trade,Amanda Ross,737,2.99,2203.63,15,1873.09,884.4,988.69
+TXN-000483,2024-07-21,2024-07,Q3-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,General Trade,Sarah Jenkins,134,4.99,668.66,0,668.66,308.2,360.46
+TXN-000484,2025-11-23,2025-11,Q4-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,South,General Trade,Emily Davis,278,9.99,2777.22,5,2638.36,1390,1248.36
+TXN-000485,2025-02-01,2025-02,Q1-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,General Trade,Robert Johnson,103,7.99,822.97,5,781.82,329.6,452.22
+TXN-000486,2024-10-30,2024-10,Q4-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,Central,Direct to Consumer,Michael Chang,41,3.99,163.59,0,163.59,65.6,97.99
+TXN-000487,2024-12-22,2024-12,Q4-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,South,E-Commerce,Michael Chang,84,7.99,671.16,0,671.16,268.8,402.36
+TXN-000488,2025-12-06,2025-12,Q4-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,General Trade,Emily Davis,328,3.49,1144.72,0,1144.72,459.2,685.52
+TXN-000489,2025-01-15,2025-01,Q1-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,Central,Direct to Consumer,Amanda Ross,3,2.99,8.97,5,8.52,3.6,4.92
+TXN-000490,2024-07-01,2024-07,Q3-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,West,Direct to Consumer,James Wilson,1,4.25,4.25,5,4.04,1.8,2.24
+TXN-000491,2024-01-22,2024-01,Q1-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,E-Commerce,Emily Davis,518,3.99,2066.82,10,1860.14,828.8,1031.34
+TXN-000492,2025-10-26,2025-10,Q4-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,Direct to Consumer,Emily Davis,256,3.99,1021.44,10,919.3,460.8,458.5
+TXN-000493,2024-11-12,2024-11,Q4-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,West,Modern Trade,Robert Johnson,455,9.99,4545.45,5,4318.18,2275,2043.18
+TXN-000494,2025-11-16,2025-11,Q4-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,East,Direct to Consumer,Amanda Ross,24,3.99,95.76,10,86.18,43.2,42.98
+TXN-000495,2024-08-07,2024-08,Q3-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,East,Modern Trade,Jessica Taylor,290,7.99,2317.1,0,2317.1,1015,1302.1
+TXN-000496,2024-07-13,2024-07,Q3-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,North,General Trade,David Smith,50,6.25,312.5,5,296.88,125,171.88
+TXN-000497,2025-11-12,2025-11,Q4-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,West,Direct to Consumer,Emily Davis,239,6.25,1493.75,5,1419.06,597.5,821.56
+TXN-000498,2025-09-08,2025-09,Q3-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,Amanda Ross,747,3.49,2607.03,5,2476.68,1195.2,1281.48
+TXN-000499,2025-02-20,2025-02,Q1-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,Central,E-Commerce,Jessica Taylor,125,8.49,1061.25,0,1061.25,425,636.25
+TXN-000500,2025-12-02,2025-12,Q4-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,South,Modern Trade,Emily Davis,674,3.99,2689.26,10,2420.33,1078.4,1341.93
+TXN-000501,2025-04-27,2025-04,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,South,Direct to Consumer,Jessica Taylor,42,3.49,146.58,0,146.58,67.2,79.38
+TXN-000502,2024-12-14,2024-12,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,East,General Trade,Sarah Jenkins,156,3.49,544.44,0,544.44,249.6,294.84
+TXN-000503,2024-03-22,2024-03,Q1-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,E-Commerce,Amanda Ross,357,12.5,4462.5,5,4239.38,1785,2454.38
+TXN-000504,2025-04-12,2025-04,Q2-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,Modern Trade,Emily Davis,343,1.99,682.57,10,614.31,274.4,339.91
+TXN-000505,2024-11-16,2024-11,Q4-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,Direct to Consumer,Jessica Taylor,19,1.99,37.81,0,37.81,15.2,22.61
+TXN-000506,2024-12-26,2024-12,Q4-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,Central,General Trade,Robert Johnson,143,6.25,893.75,5,849.06,357.5,491.56
+TXN-000507,2024-12-11,2024-12,Q4-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,Modern Trade,Emily Davis,246,7.99,1965.54,10,1768.99,787.2,981.79
+TXN-000508,2025-08-19,2025-08,Q3-2025,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,North,Direct to Consumer,Emily Davis,260,3.49,907.4,5,862.03,416,446.03
+TXN-000509,2024-03-01,2024-03,Q1-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,North,E-Commerce,Amanda Ross,505,4.25,2146.25,25,1609.69,909,700.69
+TXN-000510,2025-10-09,2025-10,Q4-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,E-Commerce,Amanda Ross,47,8.99,422.53,25,316.9,211.5,105.4
+TXN-000511,2025-05-13,2025-05,Q2-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,Central,Direct to Consumer,Michael Chang,49,8.49,416.01,5,395.21,166.6,228.61
+TXN-000512,2024-06-17,2024-06,Q2-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,South,Direct to Consumer,Michael Chang,41,4.5,184.5,5,175.28,73.8,101.48
+TXN-000513,2025-12-07,2025-12,Q4-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,Central,Modern Trade,Robert Johnson,438,14.99,6565.62,0,6565.62,2847,3718.62
+TXN-000514,2024-04-28,2024-04,Q2-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,Direct to Consumer,Emily Davis,34,9.99,339.66,0,339.66,170,169.66
+TXN-000515,2025-02-05,2025-02,Q1-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,East,E-Commerce,James Wilson,52,9.99,519.48,5,493.51,260,233.51
+TXN-000516,2025-08-02,2025-08,Q3-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,General Trade,Emily Davis,547,3.49,1909.03,0,1909.03,875.2,1033.83
+TXN-000517,2025-02-22,2025-02,Q1-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,Direct to Consumer,David Smith,46,1.99,91.54,10,82.39,36.8,45.59
+TXN-000518,2025-02-08,2025-02,Q1-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,Central,Modern Trade,David Smith,457,4.25,1942.25,15,1650.91,822.6,828.31
+TXN-000519,2024-05-19,2024-05,Q2-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,Central,General Trade,Sarah Jenkins,95,4.5,427.5,5,406.13,171,235.13
+TXN-000520,2025-01-21,2025-01,Q1-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,South,General Trade,Emily Davis,398,14.99,5966.02,5,5667.72,2587,3080.72
+TXN-000521,2024-11-04,2024-11,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Jessica Taylor,336,3.49,1172.64,5,1114.01,537.6,576.41
+TXN-000522,2025-11-14,2025-11,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Jessica Taylor,239,3.49,834.11,0,834.11,382.4,451.71
+TXN-000523,2025-11-05,2025-11,Q4-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,Modern Trade,David Smith,277,2.99,828.23,10,745.41,332.4,413.01
+TXN-000524,2024-04-14,2024-04,Q2-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,West,Direct to Consumer,Emily Davis,49,4.99,244.51,0,244.51,112.7,131.81
+TXN-000525,2024-01-08,2024-01,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Robert Johnson,339,3.49,1183.11,10,1064.8,542.4,522.4
+TXN-000526,2025-12-21,2025-12,Q4-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,South,E-Commerce,Sarah Jenkins,58,14.99,869.42,15,739.01,377,362.01
+TXN-000527,2024-09-22,2024-09,Q3-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,General Trade,Amanda Ross,106,14.99,1588.94,5,1509.49,689,820.49
+TXN-000528,2024-07-10,2024-07,Q3-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,South,Modern Trade,Emily Davis,282,8.99,2535.18,0,2535.18,987,1548.18
+TXN-000529,2024-11-21,2024-11,Q4-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,E-Commerce,Emily Davis,116,4.25,493,5,468.35,208.8,259.55
+TXN-000530,2024-05-11,2024-05,Q2-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,West,General Trade,Robert Johnson,173,4.25,735.25,0,735.25,311.4,423.85
+TXN-000531,2024-01-06,2024-01,Q1-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,South,Direct to Consumer,Robert Johnson,18,3.99,71.82,5,68.23,32.4,35.83
+TXN-000532,2024-10-03,2024-10,Q4-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,West,General Trade,Amanda Ross,75,2.99,224.25,5,213.04,90,123.04
+TXN-000533,2025-09-03,2025-09,Q3-2025,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,North,E-Commerce,Emily Davis,413,3.49,1441.37,25,1081.03,660.8,420.23
+TXN-000534,2025-10-09,2025-10,Q4-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,East,Direct to Consumer,Amanda Ross,30,3.49,104.7,5,99.47,42,57.47
+TXN-000535,2024-07-01,2024-07,Q3-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,East,Direct to Consumer,Michael Chang,5,1.99,9.95,5,9.45,4,5.45
+TXN-000536,2024-09-17,2024-09,Q3-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,East,Modern Trade,Jessica Taylor,217,4.5,976.5,10,878.85,390.6,488.25
+TXN-000537,2025-11-09,2025-11,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,General Trade,Emily Davis,590,3.49,2059.1,5,1956.14,944,1012.14
+TXN-000538,2025-08-04,2025-08,Q3-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,North,E-Commerce,Amanda Ross,29,4.5,130.5,0,130.5,52.2,78.3
+TXN-000539,2025-07-20,2025-07,Q3-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,Modern Trade,James Wilson,316,7.99,2524.84,10,2272.36,1011.2,1261.16
+TXN-000540,2024-07-04,2024-07,Q3-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,E-Commerce,Jessica Taylor,129,2.99,385.71,10,347.14,154.8,192.34
+TXN-000541,2024-05-30,2024-05,Q2-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,South,General Trade,Jessica Taylor,113,8.99,1015.87,5,965.08,508.5,456.58
+TXN-000542,2025-05-23,2025-05,Q2-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,Central,E-Commerce,David Smith,138,6.25,862.5,10,776.25,345,431.25
+TXN-000543,2025-08-06,2025-08,Q3-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,Direct to Consumer,Sarah Jenkins,11,4.25,46.75,10,42.08,19.8,22.28
+TXN-000544,2025-02-24,2025-02,Q1-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,Direct to Consumer,Emily Davis,249,8.99,2238.51,5,2126.58,871.5,1255.08
+TXN-000545,2024-04-21,2024-04,Q2-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,West,Modern Trade,Michael Chang,355,7.99,2836.45,5,2694.63,1136,1558.63
+TXN-000546,2024-04-18,2024-04,Q2-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,David Smith,661,3.49,2306.89,0,2306.89,1057.6,1249.29
+TXN-000547,2024-03-01,2024-03,Q1-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,North,General Trade,Amanda Ross,490,3.49,1710.1,0,1710.1,784,926.1
+TXN-000548,2025-10-15,2025-10,Q4-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,West,Modern Trade,Emily Davis,446,8.99,4009.54,15,3408.11,1561,1847.11
+TXN-000549,2025-05-30,2025-05,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Emily Davis,401,3.49,1399.49,0,1399.49,641.6,757.89
+TXN-000550,2025-03-23,2025-03,Q1-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,South,Direct to Consumer,James Wilson,30,1.99,59.7,10,53.73,24,29.73
+TXN-000551,2025-07-14,2025-07,Q3-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,West,Direct to Consumer,David Smith,8,8.99,71.92,0,71.92,28,43.92
+TXN-000552,2025-02-11,2025-02,Q1-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,North,E-Commerce,Emily Davis,379,2.99,1133.21,10,1019.89,454.8,565.09
+TXN-000553,2024-05-14,2024-05,Q2-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,General Trade,Sarah Jenkins,404,3.49,1409.96,0,1409.96,646.4,763.56
+TXN-000554,2025-08-10,2025-08,Q3-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,South,General Trade,Robert Johnson,113,1.99,224.87,5,213.63,90.4,123.23
+TXN-000555,2025-07-24,2025-07,Q3-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,Central,Direct to Consumer,Michael Chang,44,9.99,439.56,5,417.58,220,197.58
+TXN-000556,2024-07-15,2024-07,Q3-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,West,Modern Trade,Michael Chang,347,9.99,3466.53,10,3119.88,1735,1384.88
+TXN-000557,2024-12-08,2024-12,Q4-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,West,General Trade,Emily Davis,139,2.99,415.61,0,415.61,166.8,248.81
+TXN-000558,2025-10-11,2025-10,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Sarah Jenkins,198,3.49,691.02,5,656.47,316.8,339.67
+TXN-000559,2024-01-23,2024-01,Q1-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,East,E-Commerce,Amanda Ross,133,3.49,464.17,25,348.13,186.2,161.93
+TXN-000560,2025-07-02,2025-07,Q3-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,E-Commerce,Emily Davis,331,3.99,1320.69,25,990.52,529.6,460.92
+TXN-000561,2024-07-26,2024-07,Q3-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,North,E-Commerce,Jessica Taylor,70,7.99,559.3,0,559.3,245,314.3
+TXN-000562,2025-11-01,2025-11,Q4-2025,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,West,General Trade,Michael Chang,146,3.49,509.54,5,484.06,233.6,250.46
+TXN-000563,2024-08-21,2024-08,Q3-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,E-Commerce,Michael Chang,147,1.99,292.53,20,234.02,117.6,116.42
+TXN-000564,2025-11-09,2025-11,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,Direct to Consumer,Emily Davis,247,1.99,491.53,5,466.95,197.6,269.35
+TXN-000565,2025-10-11,2025-10,Q4-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,West,General Trade,Sarah Jenkins,181,3.99,722.19,5,686.08,289.6,396.48
+TXN-000566,2024-08-18,2024-08,Q3-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,West,E-Commerce,Michael Chang,100,3.99,399,0,399,180,219
+TXN-000567,2025-01-13,2025-01,Q1-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,E-Commerce,Sarah Jenkins,113,3.99,450.87,25,338.15,180.8,157.35
+TXN-000568,2025-06-11,2025-06,Q2-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,East,Modern Trade,Emily Davis,694,3.99,2769.06,10,2492.15,1110.4,1381.75
+TXN-000569,2024-09-09,2024-09,Q3-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,South,Direct to Consumer,Sarah Jenkins,13,3.49,45.37,0,45.37,20.8,24.57
+TXN-000570,2025-06-17,2025-06,Q2-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,South,General Trade,Sarah Jenkins,145,8.99,1303.55,0,1303.55,652.5,651.05
+TXN-000571,2024-09-13,2024-09,Q3-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,West,E-Commerce,Sarah Jenkins,64,4.99,319.36,25,239.52,147.2,92.32
+TXN-000572,2025-05-03,2025-05,Q2-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,West,Modern Trade,Emily Davis,349,8.99,3137.51,0,3137.51,1221.5,1916.01
+TXN-000573,2024-08-20,2024-08,Q3-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,North,Direct to Consumer,Robert Johnson,40,4.25,170,5,161.5,72,89.5
+TXN-000574,2024-08-23,2024-08,Q3-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,E-Commerce,Jessica Taylor,30,3.99,119.7,10,107.73,48,59.73
+TXN-000575,2024-11-22,2024-11,Q4-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,East,Modern Trade,Sarah Jenkins,500,3.99,1995,5,1895.25,900,995.25
+TXN-000576,2025-05-11,2025-05,Q2-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,South,Direct to Consumer,Emily Davis,333,2.99,995.67,5,945.89,399.6,546.29
+TXN-000577,2024-07-10,2024-07,Q3-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,West,E-Commerce,Jessica Taylor,133,8.99,1195.67,5,1135.89,465.5,670.39
+TXN-000578,2024-03-27,2024-03,Q1-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,Central,Direct to Consumer,Sarah Jenkins,37,3.99,147.63,5,140.25,66.6,73.65
+TXN-000579,2024-06-27,2024-06,Q2-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,South,E-Commerce,Michael Chang,61,2.99,182.39,25,136.79,73.2,63.59
+TXN-000580,2025-10-12,2025-10,Q4-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,Central,General Trade,Emily Davis,339,8.99,3047.61,0,3047.61,1186.5,1861.11
+TXN-000581,2025-04-06,2025-04,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,North,Direct to Consumer,Emily Davis,240,3.49,837.6,0,837.6,384,453.6
+TXN-000582,2025-08-20,2025-08,Q3-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,General Trade,Emily Davis,261,3.49,910.89,0,910.89,365.4,545.49
+TXN-000583,2025-05-17,2025-05,Q2-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,West,Direct to Consumer,Sarah Jenkins,31,9.99,309.69,0,309.69,155,154.69
+TXN-000584,2025-07-30,2025-07,Q3-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,West,E-Commerce,Emily Davis,293,2.99,876.07,10,788.46,351.6,436.86
+TXN-000585,2025-02-04,2025-02,Q1-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,South,General Trade,Robert Johnson,83,4.99,414.17,0,414.17,190.9,223.27
+TXN-000586,2024-05-05,2024-05,Q2-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,Modern Trade,James Wilson,336,1.99,668.64,0,668.64,268.8,399.84
+TXN-000587,2025-06-08,2025-06,Q2-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,Modern Trade,James Wilson,136,4.99,678.64,5,644.71,312.8,331.91
+TXN-000588,2024-06-01,2024-06,Q2-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,East,E-Commerce,David Smith,64,3.99,255.36,25,191.52,115.2,76.32
+TXN-000589,2024-08-22,2024-08,Q3-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,West,E-Commerce,Jessica Taylor,69,3.99,275.31,5,261.54,124.2,137.34
+TXN-000590,2024-07-07,2024-07,Q3-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,East,E-Commerce,David Smith,146,3.99,582.54,25,436.9,233.6,203.3
+TXN-000591,2025-03-08,2025-03,Q1-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,East,Direct to Consumer,Robert Johnson,49,7.99,391.51,10,352.36,171.5,180.86
+TXN-000592,2024-10-13,2024-10,Q4-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,West,E-Commerce,Emily Davis,142,2.99,424.58,20,339.66,170.4,169.26
+TXN-000593,2025-07-17,2025-07,Q3-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,West,E-Commerce,James Wilson,140,12.5,1750,0,1750,700,1050
+TXN-000594,2025-02-18,2025-02,Q1-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Emily Davis,439,3.49,1532.11,25,1149.08,702.4,446.68
+TXN-000595,2025-02-21,2025-02,Q1-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,Central,Direct to Consumer,Michael Chang,22,8.99,197.78,0,197.78,77,120.78
+TXN-000596,2025-12-30,2025-12,Q4-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,E-Commerce,Emily Davis,343,8.99,3083.57,25,2312.68,1543.5,769.18
+TXN-000597,2025-04-02,2025-04,Q2-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,East,Modern Trade,Amanda Ross,245,4.5,1102.5,5,1047.38,441,606.38
+TXN-000598,2025-09-12,2025-09,Q3-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,General Trade,David Smith,195,8.99,1753.05,5,1665.4,877.5,787.9
+TXN-000599,2025-02-24,2025-02,Q1-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,Central,General Trade,Sarah Jenkins,147,12.5,1837.5,5,1745.63,735,1010.63
+TXN-000600,2025-10-25,2025-10,Q4-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,Central,E-Commerce,Emily Davis,214,3.99,853.86,25,640.39,342.4,297.99
+TXN-000601,2024-01-29,2024-01,Q1-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,Direct to Consumer,Emily Davis,323,14.99,4841.77,5,4599.68,2099.5,2500.18
+TXN-000602,2025-10-08,2025-10,Q4-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,East,Direct to Consumer,James Wilson,28,14.99,419.72,0,419.72,182,237.72
+TXN-000603,2025-06-09,2025-06,Q2-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,Central,Direct to Consumer,Emily Davis,166,4.5,747,10,672.3,298.8,373.5
+TXN-000604,2024-04-21,2024-04,Q2-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,Central,E-Commerce,Sarah Jenkins,30,3.99,119.7,15,101.75,48,53.75
+TXN-000605,2025-03-08,2025-03,Q1-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,E-Commerce,Michael Chang,96,3.99,383.04,0,383.04,153.6,229.44
+TXN-000606,2024-10-13,2024-10,Q4-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,General Trade,Robert Johnson,183,4.99,913.17,0,913.17,420.9,492.27
+TXN-000607,2025-07-19,2025-07,Q3-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,South,Modern Trade,Sarah Jenkins,213,2.99,636.87,5,605.03,255.6,349.43
+TXN-000608,2025-11-24,2025-11,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,East,Modern Trade,Emily Davis,636,3.49,2219.64,5,2108.66,1017.6,1091.06
+TXN-000609,2025-06-05,2025-06,Q2-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,South,General Trade,James Wilson,191,2.99,571.09,0,571.09,229.2,341.89
+TXN-000610,2024-09-25,2024-09,Q3-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,South,Modern Trade,David Smith,293,1.99,583.07,0,583.07,234.4,348.67
+TXN-000611,2025-07-25,2025-07,Q3-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,East,Direct to Consumer,Sarah Jenkins,8,7.99,63.92,0,63.92,28,35.92
+TXN-000612,2024-09-11,2024-09,Q3-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,Central,General Trade,Jessica Taylor,71,3.49,247.79,0,247.79,113.6,134.19
+TXN-000613,2024-05-01,2024-05,Q2-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,Central,Direct to Consumer,Jessica Taylor,10,3.99,39.9,0,39.9,16,23.9
+TXN-000614,2025-02-27,2025-02,Q1-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,South,Modern Trade,Robert Johnson,321,3.99,1280.79,15,1088.67,577.8,510.87
+TXN-000615,2025-03-22,2025-03,Q1-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Emily Davis,554,3.49,1933.46,5,1836.79,886.4,950.39
+TXN-000616,2025-04-10,2025-04,Q2-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,General Trade,Emily Davis,407,4.25,1729.75,0,1729.75,732.6,997.15
+TXN-000617,2025-11-21,2025-11,Q4-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,Modern Trade,Amanda Ross,146,2.99,436.54,10,392.89,175.2,217.69
+TXN-000618,2025-06-10,2025-06,Q2-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,East,Modern Trade,Jessica Taylor,465,1.99,925.35,5,879.08,372,507.08
+TXN-000619,2024-06-29,2024-06,Q2-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,South,General Trade,Michael Chang,160,3.49,558.4,0,558.4,224,334.4
+TXN-000620,2024-09-08,2024-09,Q3-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,Modern Trade,Amanda Ross,468,8.99,4207.32,15,3576.22,2106,1470.22
+TXN-000621,2025-11-05,2025-11,Q4-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,General Trade,Jessica Taylor,155,2.99,463.45,0,463.45,186,277.45
+TXN-000622,2024-07-13,2024-07,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,East,General Trade,Michael Chang,169,3.49,589.81,0,589.81,270.4,319.41
+TXN-000623,2025-02-26,2025-02,Q1-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,East,General Trade,James Wilson,136,8.49,1154.64,0,1154.64,462.4,692.24
+TXN-000624,2025-06-18,2025-06,Q2-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,General Trade,Emily Davis,359,4.99,1791.41,0,1791.41,825.7,965.71
+TXN-000625,2025-08-08,2025-08,Q3-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,Modern Trade,Robert Johnson,245,3.99,977.55,0,977.55,392,585.55
+TXN-000626,2025-04-29,2025-04,Q2-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,South,Modern Trade,Amanda Ross,499,4.5,2245.5,10,2020.95,898.2,1122.75
+TXN-000627,2024-10-09,2024-10,Q4-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,North,E-Commerce,Emily Davis,77,7.99,615.23,15,522.95,269.5,253.45
+TXN-000628,2024-07-29,2024-07,Q3-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,Direct to Consumer,Robert Johnson,42,8.99,377.58,0,377.58,147,230.58
+TXN-000629,2024-05-07,2024-05,Q2-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,Central,E-Commerce,Robert Johnson,49,8.99,440.51,0,440.51,171.5,269.01
+TXN-000630,2025-05-16,2025-05,Q2-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,Central,General Trade,Michael Chang,200,4.25,850,0,850,360,490
+TXN-000631,2024-09-25,2024-09,Q3-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,East,E-Commerce,Jessica Taylor,28,4.99,139.72,0,139.72,64.4,75.32
+TXN-000632,2024-09-30,2024-09,Q3-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,North,General Trade,James Wilson,154,3.49,537.46,5,510.59,246.4,264.19
+TXN-000633,2024-02-16,2024-02,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,Central,E-Commerce,David Smith,113,3.49,394.37,15,335.21,180.8,154.41
+TXN-000634,2024-09-21,2024-09,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,South,Direct to Consumer,James Wilson,35,3.49,122.15,5,116.04,56,60.04
+TXN-000635,2024-09-16,2024-09,Q3-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,West,E-Commerce,Michael Chang,117,1.99,232.83,0,232.83,93.6,139.23
+TXN-000636,2025-08-03,2025-08,Q3-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,East,E-Commerce,Emily Davis,352,8.99,3164.48,20,2531.58,1584,947.58
+TXN-000637,2024-02-25,2024-02,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,David Smith,556,3.49,1940.44,15,1649.37,889.6,759.77
+TXN-000638,2024-08-21,2024-08,Q3-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,Central,Direct to Consumer,Amanda Ross,1,8.49,8.49,10,7.64,3.4,4.24
+TXN-000639,2024-10-14,2024-10,Q4-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,South,General Trade,Michael Chang,98,4.99,489.02,0,489.02,225.4,263.62
+TXN-000640,2024-06-15,2024-06,Q2-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,Central,General Trade,Michael Chang,85,9.99,849.15,0,849.15,425,424.15
+TXN-000641,2024-01-14,2024-01,Q1-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,South,Modern Trade,David Smith,106,1.99,210.94,15,179.3,84.8,94.5
+TXN-000642,2024-04-14,2024-04,Q2-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,East,Direct to Consumer,Michael Chang,31,1.99,61.69,0,61.69,24.8,36.89
+TXN-000643,2024-10-26,2024-10,Q4-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,West,General Trade,Michael Chang,139,3.99,554.61,5,526.88,250.2,276.68
+TXN-000644,2024-10-21,2024-10,Q4-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,West,E-Commerce,Michael Chang,39,1.99,77.61,20,62.09,31.2,30.89
+TXN-000645,2024-01-30,2024-01,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,North,General Trade,Sarah Jenkins,430,3.49,1500.7,5,1425.66,688,737.66
+TXN-000646,2024-03-05,2024-03,Q1-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,Modern Trade,Amanda Ross,473,2.99,1414.27,5,1343.56,567.6,775.96
+TXN-000647,2025-09-29,2025-09,Q3-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,Direct to Consumer,Jessica Taylor,43,14.99,644.57,0,644.57,279.5,365.07
+TXN-000648,2024-08-02,2024-08,Q3-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,E-Commerce,Michael Chang,27,12.5,337.5,0,337.5,135,202.5
+TXN-000649,2024-05-05,2024-05,Q2-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,South,Modern Trade,Emily Davis,337,8.49,2861.13,15,2431.96,1145.8,1286.16
+TXN-000650,2024-07-04,2024-07,Q3-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,South,Direct to Consumer,Robert Johnson,1,6.25,6.25,0,6.25,2.5,3.75
+TXN-000651,2025-05-26,2025-05,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,East,Modern Trade,Robert Johnson,208,3.49,725.92,5,689.62,332.8,356.82
+TXN-000652,2025-04-25,2025-04,Q2-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,E-Commerce,Emily Davis,233,3.49,813.17,25,609.88,326.2,283.68
+TXN-000653,2025-05-04,2025-05,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,Central,Modern Trade,Jessica Taylor,276,3.49,963.24,5,915.08,441.6,473.48
+TXN-000654,2025-03-30,2025-03,Q1-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,South,Direct to Consumer,Emily Davis,164,7.99,1310.36,0,1310.36,524.8,785.56
+TXN-000655,2025-11-28,2025-11,Q4-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,Central,General Trade,Sarah Jenkins,87,4.25,369.75,0,369.75,156.6,213.15
+TXN-000656,2025-08-30,2025-08,Q3-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,East,Direct to Consumer,Emily Davis,332,3.99,1324.68,10,1192.21,531.2,661.01
+TXN-000657,2024-05-07,2024-05,Q2-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,South,Modern Trade,Amanda Ross,366,1.99,728.34,5,691.92,292.8,399.12
+TXN-000658,2025-01-18,2025-01,Q1-2025,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,Central,General Trade,Emily Davis,327,3.49,1141.23,0,1141.23,523.2,618.03
+TXN-000659,2024-09-19,2024-09,Q3-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,West,Modern Trade,Jessica Taylor,226,3.99,901.74,10,811.57,361.6,449.97
+TXN-000660,2024-03-12,2024-03,Q1-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,East,Modern Trade,Michael Chang,317,8.49,2691.33,15,2287.63,1077.8,1209.83
+TXN-000661,2025-06-26,2025-06,Q2-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,South,General Trade,David Smith,142,1.99,282.58,5,268.45,113.6,154.85
+TXN-000662,2024-03-07,2024-03,Q1-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,East,Direct to Consumer,Michael Chang,37,4.5,166.5,0,166.5,66.6,99.9
+TXN-000663,2025-06-08,2025-06,Q2-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,Central,E-Commerce,Robert Johnson,96,8.49,815.04,10,733.54,326.4,407.14
+TXN-000664,2025-02-26,2025-02,Q1-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,South,General Trade,Emily Davis,294,6.25,1837.5,0,1837.5,735,1102.5
+TXN-000665,2024-04-29,2024-04,Q2-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,General Trade,James Wilson,155,4.99,773.45,0,773.45,356.5,416.95
+TXN-000666,2024-03-06,2024-03,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Michael Chang,256,3.49,893.44,10,804.1,409.6,394.5
+TXN-000667,2025-01-14,2025-01,Q1-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,East,Modern Trade,James Wilson,390,4.5,1755,0,1755,702,1053
+TXN-000668,2025-12-18,2025-12,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,Direct to Consumer,Emily Davis,253,1.99,503.47,10,453.12,202.4,250.72
+TXN-000669,2025-07-15,2025-07,Q3-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,Direct to Consumer,Amanda Ross,20,4.99,99.8,5,94.81,46,48.81
+TXN-000670,2025-12-14,2025-12,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,East,Direct to Consumer,Robert Johnson,28,3.49,97.72,10,87.95,44.8,43.15
+TXN-000671,2024-12-11,2024-12,Q4-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,South,Direct to Consumer,James Wilson,15,3.49,52.35,5,49.73,21,28.73
+TXN-000672,2024-04-02,2024-04,Q2-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,South,E-Commerce,David Smith,57,12.5,712.5,10,641.25,285,356.25
+TXN-000673,2024-03-02,2024-03,Q1-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,South,E-Commerce,Emily Davis,122,14.99,1828.78,15,1554.46,793,761.46
+TXN-000674,2025-07-30,2025-07,Q3-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,Modern Trade,Michael Chang,378,8.99,3398.22,10,3058.4,1323,1735.4
+TXN-000675,2024-05-16,2024-05,Q2-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,James Wilson,299,3.49,1043.51,20,834.81,478.4,356.41
+TXN-000676,2025-08-04,2025-08,Q3-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,West,General Trade,Emily Davis,435,3.49,1518.15,5,1442.24,609,833.24
+TXN-000677,2024-06-10,2024-06,Q2-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,West,General Trade,Robert Johnson,173,4.99,863.27,5,820.11,397.9,422.21
+TXN-000678,2025-07-15,2025-07,Q3-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,Central,Direct to Consumer,Michael Chang,37,2.99,110.63,0,110.63,44.4,66.23
+TXN-000679,2025-11-23,2025-11,Q4-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,Central,Direct to Consumer,Amanda Ross,13,2.99,38.87,5,36.93,15.6,21.33
+TXN-000680,2025-03-19,2025-03,Q1-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,East,E-Commerce,Emily Davis,342,8.49,2903.58,0,2903.58,1162.8,1740.78
+TXN-000681,2025-04-29,2025-04,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,Emily Davis,581,3.49,2027.69,10,1824.92,929.6,895.32
+TXN-000682,2024-02-21,2024-02,Q1-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,Modern Trade,Emily Davis,515,3.49,1797.35,15,1527.75,721,806.75
+TXN-000683,2024-07-29,2024-07,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Robert Johnson,231,3.49,806.19,10,725.57,369.6,355.97
+TXN-000684,2024-05-19,2024-05,Q2-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,South,General Trade,David Smith,140,3.49,488.6,5,464.17,224,240.17
+TXN-000685,2025-01-07,2025-01,Q1-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,South,E-Commerce,James Wilson,148,8.99,1330.52,0,1330.52,518,812.52
+TXN-000686,2024-09-28,2024-09,Q3-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,East,General Trade,Jessica Taylor,51,1.99,101.49,5,96.42,40.8,55.62
+TXN-000687,2024-01-02,2024-01,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,Robert Johnson,336,3.49,1172.64,5,1114.01,537.6,576.41
+TXN-000688,2024-12-10,2024-12,Q4-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,West,Direct to Consumer,Sarah Jenkins,12,3.99,47.88,5,45.49,21.6,23.89
+TXN-000689,2025-07-03,2025-07,Q3-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,Central,General Trade,Amanda Ross,64,3.99,255.36,5,242.59,102.4,140.19
+TXN-000690,2024-05-06,2024-05,Q2-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,South,General Trade,Robert Johnson,87,4.99,434.13,0,434.13,200.1,234.03
+TXN-000691,2025-05-22,2025-05,Q2-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,Central,E-Commerce,Emily Davis,389,4.25,1653.25,15,1405.26,700.2,705.06
+TXN-000692,2024-09-05,2024-09,Q3-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,South,E-Commerce,Sarah Jenkins,99,2.99,296.01,25,222.01,118.8,103.21
+TXN-000693,2024-02-01,2024-02,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,James Wilson,655,3.49,2285.95,0,2285.95,1048,1237.95
+TXN-000694,2024-04-18,2024-04,Q2-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,Central,Modern Trade,Michael Chang,331,7.99,2644.69,10,2380.22,1158.5,1221.72
+TXN-000695,2024-09-12,2024-09,Q3-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,Central,Direct to Consumer,David Smith,45,8.99,404.55,0,404.55,157.5,247.05
+TXN-000696,2024-09-11,2024-09,Q3-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,South,General Trade,Jessica Taylor,162,3.99,646.38,5,614.06,259.2,354.86
+TXN-000697,2024-06-22,2024-06,Q2-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,Modern Trade,James Wilson,417,4.99,2080.83,5,1976.79,959.1,1017.69
+TXN-000698,2025-04-29,2025-04,Q2-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,North,Direct to Consumer,David Smith,3,8.99,26.97,5,25.62,13.5,12.12
+TXN-000699,2024-02-28,2024-02,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,Sarah Jenkins,257,3.49,896.93,10,807.24,411.2,396.04
+TXN-000700,2024-08-08,2024-08,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,North,General Trade,Amanda Ross,118,3.49,411.82,5,391.23,188.8,202.43
+TXN-000701,2024-11-28,2024-11,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,North,Modern Trade,Emily Davis,283,3.49,987.67,10,888.9,452.8,436.1
+TXN-000702,2024-12-13,2024-12,Q4-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,Central,General Trade,James Wilson,122,14.99,1828.78,5,1737.34,793,944.34
+TXN-000703,2025-10-25,2025-10,Q4-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,Direct to Consumer,Robert Johnson,37,4.25,157.25,0,157.25,66.6,90.65
+TXN-000704,2025-11-14,2025-11,Q4-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,Modern Trade,Emily Davis,457,3.49,1594.93,5,1515.18,639.8,875.38
+TXN-000705,2024-06-08,2024-06,Q2-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,Central,Direct to Consumer,Jessica Taylor,2,3.99,7.98,5,7.58,3.2,4.38
+TXN-000706,2025-09-23,2025-09,Q3-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,General Trade,David Smith,158,1.99,314.42,5,298.7,126.4,172.3
+TXN-000707,2024-06-24,2024-06,Q2-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,Central,Direct to Consumer,Robert Johnson,19,8.99,170.81,10,153.73,66.5,87.23
+TXN-000708,2025-12-28,2025-12,Q4-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,Central,Modern Trade,Emily Davis,413,3.99,1647.87,10,1483.08,660.8,822.28
+TXN-000709,2024-02-22,2024-02,Q1-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,West,General Trade,David Smith,103,6.25,643.75,0,643.75,257.5,386.25
+TXN-000710,2025-10-20,2025-10,Q4-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,West,General Trade,David Smith,161,3.99,642.39,0,642.39,257.6,384.79
+TXN-000711,2024-10-28,2024-10,Q4-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,Direct to Consumer,Jessica Taylor,13,4.25,55.25,0,55.25,23.4,31.85
+TXN-000712,2025-01-29,2025-01,Q1-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,South,Direct to Consumer,Emily Davis,165,8.49,1400.85,10,1260.76,561,699.76
+TXN-000713,2025-04-18,2025-04,Q2-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,North,Modern Trade,Robert Johnson,254,4.5,1143,5,1085.85,457.2,628.65
+TXN-000714,2024-11-01,2024-11,Q4-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,South,General Trade,Michael Chang,140,7.99,1118.6,0,1118.6,448,670.6
+TXN-000715,2025-12-31,2025-12,Q4-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,North,General Trade,Emily Davis,232,8.99,2085.68,5,1981.4,1044,937.4
+TXN-000716,2024-03-18,2024-03,Q1-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,E-Commerce,Robert Johnson,55,2.99,164.45,15,139.78,66,73.78
+TXN-000717,2025-01-03,2025-01,Q1-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,Modern Trade,Amanda Ross,173,2.99,517.27,15,439.68,207.6,232.08
+TXN-000718,2025-07-27,2025-07,Q3-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,Modern Trade,Amanda Ross,412,4.99,2055.88,5,1953.09,947.6,1005.49
+TXN-000719,2025-05-01,2025-05,Q2-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,Central,Direct to Consumer,Michael Chang,3,12.5,37.5,0,37.5,15,22.5
+TXN-000720,2025-09-07,2025-09,Q3-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,Central,Modern Trade,Emily Davis,597,2.99,1785.03,10,1606.53,716.4,890.13
+TXN-000721,2024-03-18,2024-03,Q1-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,Central,E-Commerce,Jessica Taylor,35,4.5,157.5,25,118.13,63,55.13
+TXN-000722,2024-12-30,2024-12,Q4-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,East,General Trade,Emily Davis,133,7.99,1062.67,5,1009.54,425.6,583.94
+TXN-000723,2024-04-17,2024-04,Q2-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,East,Modern Trade,David Smith,169,1.99,336.31,10,302.68,135.2,167.48
+TXN-000724,2025-06-07,2025-06,Q2-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,Modern Trade,Emily Davis,415,4.25,1763.75,5,1675.56,747,928.56
+TXN-000725,2025-02-19,2025-02,Q1-2025,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,Central,Modern Trade,Sarah Jenkins,292,3.49,1019.08,0,1019.08,467.2,551.88
+TXN-000726,2024-10-10,2024-10,Q4-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,South,E-Commerce,Sarah Jenkins,46,1.99,91.54,15,77.81,36.8,41.01
+TXN-000727,2025-12-07,2025-12,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,Central,Modern Trade,David Smith,471,3.49,1643.79,5,1561.6,753.6,808
+TXN-000728,2024-01-05,2024-01,Q1-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,General Trade,Sarah Jenkins,462,14.99,6925.38,5,6579.11,3003,3576.11
+TXN-000729,2025-02-05,2025-02,Q1-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,David Smith,412,3.49,1437.88,5,1365.99,659.2,706.79
+TXN-000730,2024-03-28,2024-03,Q1-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,West,E-Commerce,David Smith,49,6.25,306.25,0,306.25,122.5,183.75
+TXN-000731,2024-10-23,2024-10,Q4-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,West,Direct to Consumer,James Wilson,21,3.99,83.79,10,75.41,33.6,41.81
+TXN-000732,2024-02-04,2024-02,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,James Wilson,608,3.49,2121.92,10,1909.73,972.8,936.93
+TXN-000733,2025-01-11,2025-01,Q1-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,West,General Trade,Robert Johnson,50,14.99,749.5,0,749.5,325,424.5
+TXN-000734,2025-08-22,2025-08,Q3-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,West,Direct to Consumer,Michael Chang,35,3.99,139.65,5,132.67,63,69.67
+TXN-000735,2025-08-18,2025-08,Q3-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,East,E-Commerce,David Smith,30,8.99,269.7,5,256.21,135,121.21
+TXN-000736,2025-03-28,2025-03,Q1-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,North,Direct to Consumer,Emily Davis,321,1.99,638.79,10,574.91,256.8,318.11
+TXN-000737,2024-05-18,2024-05,Q2-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,West,Modern Trade,Amanda Ross,426,7.99,3403.74,5,3233.55,1363.2,1870.35
+TXN-000738,2025-09-24,2025-09,Q3-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,East,Modern Trade,Amanda Ross,240,7.99,1917.6,10,1725.84,840,885.84
+TXN-000739,2024-08-28,2024-08,Q3-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,Central,Direct to Consumer,Jessica Taylor,37,14.99,554.63,0,554.63,240.5,314.13
+TXN-000740,2025-08-20,2025-08,Q3-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,East,General Trade,Emily Davis,332,1.99,660.68,5,627.65,265.6,362.05
+TXN-000741,2025-10-19,2025-10,Q4-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,South,Modern Trade,Amanda Ross,486,6.25,3037.5,0,3037.5,1215,1822.5
+TXN-000742,2025-04-11,2025-04,Q2-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,South,Modern Trade,James Wilson,352,3.99,1404.48,0,1404.48,563.2,841.28
+TXN-000743,2024-02-10,2024-02,Q1-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,Central,Direct to Consumer,Emily Davis,35,7.99,279.65,5,265.67,122.5,143.17
+TXN-000744,2025-04-25,2025-04,Q2-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,General Trade,Emily Davis,407,3.49,1420.43,0,1420.43,569.8,850.63
+TXN-000745,2024-12-18,2024-12,Q4-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,General Trade,David Smith,93,2.99,278.07,0,278.07,111.6,166.47
+TXN-000746,2025-04-21,2025-04,Q2-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,South,Modern Trade,Robert Johnson,287,12.5,3587.5,0,3587.5,1435,2152.5
+TXN-000747,2025-08-20,2025-08,Q3-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Jessica Taylor,334,3.49,1165.66,15,990.81,534.4,456.41
+TXN-000748,2024-08-05,2024-08,Q3-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,Central,Direct to Consumer,James Wilson,26,3.99,103.74,10,93.37,41.6,51.77
+TXN-000749,2024-02-11,2024-02,Q1-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,West,E-Commerce,David Smith,112,8.99,1006.88,20,805.5,504,301.5
+TXN-000750,2025-11-04,2025-11,Q4-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,Direct to Consumer,David Smith,40,3.99,159.6,5,151.62,64,87.62
+TXN-000751,2025-09-28,2025-09,Q3-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,North,Direct to Consumer,Sarah Jenkins,16,7.99,127.84,10,115.06,56,59.06
+TXN-000752,2024-11-06,2024-11,Q4-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,E-Commerce,Michael Chang,135,8.99,1213.65,20,970.92,607.5,363.42
+TXN-000753,2025-06-26,2025-06,Q2-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,E-Commerce,Amanda Ross,47,12.5,587.5,10,528.75,235,293.75
+TXN-000754,2025-05-25,2025-05,Q2-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,South,Direct to Consumer,Emily Davis,218,3.99,869.82,0,869.82,392.4,477.42
+TXN-000755,2024-07-11,2024-07,Q3-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,West,Modern Trade,Amanda Ross,271,3.99,1081.29,0,1081.29,487.8,593.49
+TXN-000756,2024-07-30,2024-07,Q3-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,E-Commerce,James Wilson,60,2.99,179.4,5,170.43,72,98.43
+TXN-000757,2024-06-23,2024-06,Q2-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,Central,Direct to Consumer,Sarah Jenkins,43,14.99,644.57,5,612.34,279.5,332.84
+TXN-000758,2025-08-05,2025-08,Q3-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,Direct to Consumer,Amanda Ross,44,3.49,153.56,5,145.88,61.6,84.28
+TXN-000759,2025-08-23,2025-08,Q3-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,North,Direct to Consumer,Emily Davis,265,1.99,527.35,0,527.35,212,315.35
+TXN-000760,2025-02-26,2025-02,Q1-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,East,E-Commerce,Emily Davis,302,6.25,1887.5,25,1415.63,755,660.63
+TXN-000761,2025-11-19,2025-11,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,E-Commerce,Sarah Jenkins,68,1.99,135.32,15,115.02,54.4,60.62
+TXN-000762,2024-02-07,2024-02,Q1-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,E-Commerce,James Wilson,507,1.99,1008.93,25,756.7,405.6,351.1
+TXN-000763,2025-03-30,2025-03,Q1-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,East,Direct to Consumer,Emily Davis,279,1.99,555.21,0,555.21,223.2,332.01
+TXN-000764,2024-08-20,2024-08,Q3-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,West,Modern Trade,Michael Chang,346,6.25,2162.5,0,2162.5,865,1297.5
+TXN-000765,2024-04-01,2024-04,Q2-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,Modern Trade,Emily Davis,184,2.99,550.16,5,522.65,220.8,301.85
+TXN-000766,2025-10-09,2025-10,Q4-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,East,Direct to Consumer,Robert Johnson,4,3.99,15.96,0,15.96,6.4,9.56
+TXN-000767,2025-12-17,2025-12,Q4-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,West,E-Commerce,Jessica Taylor,71,3.49,247.79,10,223.01,99.4,123.61
+TXN-000768,2024-01-28,2024-01,Q1-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,Central,E-Commerce,Robert Johnson,71,3.99,283.29,10,254.96,113.6,141.36
+TXN-000769,2024-11-02,2024-11,Q4-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,North,Direct to Consumer,Emily Davis,33,6.25,206.25,0,206.25,82.5,123.75
+TXN-000770,2024-01-08,2024-01,Q1-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,Modern Trade,James Wilson,205,8.99,1842.95,5,1750.8,922.5,828.3
+TXN-000771,2024-06-09,2024-06,Q2-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,North,E-Commerce,Jessica Taylor,32,4.25,136,15,115.6,57.6,58
+TXN-000772,2024-04-03,2024-04,Q2-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,East,Direct to Consumer,Emily Davis,8,7.99,63.92,10,57.53,25.6,31.93
+TXN-000773,2025-01-23,2025-01,Q1-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,East,E-Commerce,Amanda Ross,91,6.25,568.75,10,511.88,227.5,284.38
+TXN-000774,2024-12-26,2024-12,Q4-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,East,E-Commerce,Michael Chang,53,3.99,211.47,25,158.6,84.8,73.8
+TXN-000775,2025-09-15,2025-09,Q3-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,Modern Trade,Robert Johnson,376,7.99,3004.24,10,2703.82,1203.2,1500.62
+TXN-000776,2024-08-31,2024-08,Q3-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,South,E-Commerce,David Smith,43,3.99,171.57,25,128.68,77.4,51.28
+TXN-000777,2024-05-30,2024-05,Q2-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,E-Commerce,James Wilson,20,3.49,69.8,10,62.82,28,34.82
+TXN-000778,2024-08-15,2024-08,Q3-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,South,E-Commerce,Sarah Jenkins,53,3.99,211.47,25,158.6,95.4,63.2
+TXN-000779,2024-04-10,2024-04,Q2-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,East,Direct to Consumer,James Wilson,2,4.99,9.98,5,9.48,4.6,4.88
+TXN-000780,2024-12-16,2024-12,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,James Wilson,343,3.49,1197.07,5,1137.22,548.8,588.42
+TXN-000781,2024-07-03,2024-07,Q3-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,Modern Trade,David Smith,295,4.99,1472.05,0,1472.05,678.5,793.55
+TXN-000782,2025-08-13,2025-08,Q3-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,West,E-Commerce,Emily Davis,421,4.5,1894.5,5,1799.77,757.8,1041.97
+TXN-000783,2025-11-07,2025-11,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,North,E-Commerce,Sarah Jenkins,87,1.99,173.13,15,147.16,69.6,77.56
+TXN-000784,2024-10-19,2024-10,Q4-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,Central,E-Commerce,Michael Chang,97,9.99,969.03,0,969.03,485,484.03
+TXN-000785,2025-04-03,2025-04,Q2-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,E-Commerce,James Wilson,70,12.5,875,5,831.25,350,481.25
+TXN-000786,2025-07-24,2025-07,Q3-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,North,Direct to Consumer,Robert Johnson,38,1.99,75.62,10,68.06,30.4,37.66
+TXN-000787,2025-11-06,2025-11,Q4-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,West,Direct to Consumer,David Smith,44,2.99,131.56,5,124.98,52.8,72.18
+TXN-000788,2025-02-08,2025-02,Q1-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,East,Modern Trade,Emily Davis,731,8.49,6206.19,5,5895.88,2485.4,3410.48
+TXN-000789,2024-07-29,2024-07,Q3-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,South,Modern Trade,Amanda Ross,372,3.99,1484.28,5,1410.07,669.6,740.47
+TXN-000790,2024-05-11,2024-05,Q2-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,South,E-Commerce,Jessica Taylor,27,8.99,242.73,5,230.59,121.5,109.09
+TXN-000791,2024-04-04,2024-04,Q2-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,West,General Trade,Sarah Jenkins,142,8.99,1276.58,0,1276.58,639,637.58
+TXN-000792,2024-07-02,2024-07,Q3-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,East,Direct to Consumer,James Wilson,17,6.25,106.25,0,106.25,42.5,63.75
+TXN-000793,2024-01-27,2024-01,Q1-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,North,Direct to Consumer,Amanda Ross,304,3.49,1060.96,0,1060.96,486.4,574.56
+TXN-000794,2025-11-13,2025-11,Q4-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,West,General Trade,Jessica Taylor,185,4.5,832.5,0,832.5,333,499.5
+TXN-000795,2025-09-02,2025-09,Q3-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,Direct to Consumer,Emily Davis,316,1.99,628.84,10,565.96,252.8,313.16
+TXN-000796,2024-05-07,2024-05,Q2-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,Direct to Consumer,Robert Johnson,25,3.49,87.25,10,78.53,35,43.53
+TXN-000797,2024-07-05,2024-07,Q3-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,South,E-Commerce,David Smith,100,8.99,899,10,809.1,350,459.1
+TXN-000798,2024-09-20,2024-09,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,James Wilson,245,3.49,855.05,0,855.05,392,463.05
+TXN-000799,2025-11-22,2025-11,Q4-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,General Trade,Sarah Jenkins,50,14.99,749.5,5,712.02,325,387.02
+TXN-000800,2024-08-10,2024-08,Q3-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,South,Direct to Consumer,Amanda Ross,44,4.5,198,5,188.1,79.2,108.9
+TXN-000801,2024-04-26,2024-04,Q2-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,Central,Modern Trade,Amanda Ross,208,2.99,621.92,0,621.92,249.6,372.32
+TXN-000802,2024-12-20,2024-12,Q4-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,East,E-Commerce,Robert Johnson,49,4.99,244.51,0,244.51,112.7,131.81
+TXN-000803,2025-11-17,2025-11,Q4-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,South,General Trade,David Smith,87,6.25,543.75,5,516.56,217.5,299.06
+TXN-000804,2025-11-12,2025-11,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Emily Davis,538,3.49,1877.62,20,1502.1,860.8,641.3
+TXN-000805,2024-12-01,2024-12,Q4-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,General Trade,Emily Davis,119,8.99,1069.81,0,1069.81,535.5,534.31
+TXN-000806,2025-05-12,2025-05,Q2-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,South,Direct to Consumer,Amanda Ross,43,8.49,365.07,0,365.07,146.2,218.87
+TXN-000807,2024-08-30,2024-08,Q3-2024,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,South,Direct to Consumer,Jessica Taylor,46,4.25,195.5,5,185.72,82.8,102.92
+TXN-000808,2024-11-28,2024-11,Q4-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,North,E-Commerce,David Smith,106,6.25,662.5,15,563.13,265,298.13
+TXN-000809,2025-12-21,2025-12,Q4-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,East,E-Commerce,Amanda Ross,98,4.99,489.02,15,415.67,225.4,190.27
+TXN-000810,2025-09-14,2025-09,Q3-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,North,Modern Trade,Jessica Taylor,390,14.99,5846.1,5,5553.8,2535,3018.8
+TXN-000811,2025-02-28,2025-02,Q1-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,North,E-Commerce,James Wilson,113,4.25,480.25,10,432.23,203.4,228.83
+TXN-000812,2025-10-18,2025-10,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,Direct to Consumer,Emily Davis,216,1.99,429.84,10,386.86,172.8,214.06
+TXN-000813,2025-05-20,2025-05,Q2-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,South,Modern Trade,Michael Chang,321,7.99,2564.79,10,2308.31,1123.5,1184.81
+TXN-000814,2024-02-05,2024-02,Q1-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,West,Modern Trade,Sarah Jenkins,168,14.99,2518.32,0,2518.32,1092,1426.32
+TXN-000815,2024-03-31,2024-03,Q1-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,North,Modern Trade,Emily Davis,763,7.99,6096.37,10,5486.73,2670.5,2816.23
+TXN-000816,2024-03-05,2024-03,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,General Trade,James Wilson,359,3.49,1252.91,5,1190.26,574.4,615.86
+TXN-000817,2024-07-25,2024-07,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Sarah Jenkins,270,3.49,942.3,5,895.18,432,463.18
+TXN-000818,2025-01-07,2025-01,Q1-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,Modern Trade,Jessica Taylor,118,3.49,411.82,15,350.05,165.2,184.85
+TXN-000819,2024-04-05,2024-04,Q2-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,East,E-Commerce,David Smith,88,3.99,351.12,15,298.45,158.4,140.05
+TXN-000820,2024-02-15,2024-02,Q1-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,North,Modern Trade,Michael Chang,777,2.99,2323.23,0,2323.23,932.4,1390.83
+TXN-000821,2025-04-06,2025-04,Q2-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,North,Modern Trade,David Smith,227,4.25,964.75,10,868.27,408.6,459.67
+TXN-000822,2024-11-08,2024-11,Q4-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,South,E-Commerce,James Wilson,114,1.99,226.86,10,204.17,91.2,112.97
+TXN-000823,2024-08-14,2024-08,Q3-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,East,Modern Trade,Amanda Ross,146,1.99,290.54,15,246.96,116.8,130.16
+TXN-000824,2025-05-25,2025-05,Q2-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,Central,General Trade,Emily Davis,296,4.5,1332,5,1265.4,532.8,732.6
+TXN-000825,2025-05-29,2025-05,Q2-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,Central,Direct to Consumer,Emily Davis,219,3.99,873.81,5,830.12,350.4,479.72
+TXN-000826,2024-08-29,2024-08,Q3-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,South,E-Commerce,James Wilson,24,3.49,83.76,5,79.57,38.4,41.17
+TXN-000827,2025-03-30,2025-03,Q1-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,South,Modern Trade,David Smith,458,3.49,1598.42,5,1518.5,641.2,877.3
+TXN-000828,2024-12-13,2024-12,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Jessica Taylor,218,3.49,760.82,0,760.82,348.8,412.02
+TXN-000829,2024-07-06,2024-07,Q3-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,West,Direct to Consumer,Amanda Ross,28,3.49,97.72,0,97.72,39.2,58.52
+TXN-000830,2025-01-23,2025-01,Q1-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,North,Modern Trade,Jessica Taylor,464,4.25,1972,0,1972,835.2,1136.8
+TXN-000831,2024-01-22,2024-01,Q1-2024,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,East,General Trade,Michael Chang,180,12.5,2250,5,2137.5,900,1237.5
+TXN-000832,2024-06-05,2024-06,Q2-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,West,Modern Trade,Amanda Ross,334,7.99,2668.66,5,2535.23,1068.8,1466.43
+TXN-000833,2024-02-27,2024-02,Q1-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,East,Direct to Consumer,Sarah Jenkins,28,4.5,126,0,126,50.4,75.6
+TXN-000834,2024-11-09,2024-11,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Sarah Jenkins,198,3.49,691.02,0,691.02,316.8,374.22
+TXN-000835,2024-03-03,2024-03,Q1-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,General Trade,Amanda Ross,92,1.99,183.08,0,183.08,73.6,109.48
+TXN-000836,2025-10-21,2025-10,Q4-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,E-Commerce,Emily Davis,314,2.99,938.86,15,798.03,376.8,421.23
+TXN-000837,2024-02-25,2024-02,Q1-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,East,General Trade,Amanda Ross,111,9.99,1108.89,5,1053.45,555,498.45
+TXN-000838,2025-09-24,2025-09,Q3-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,North,E-Commerce,Amanda Ross,102,8.49,865.98,10,779.38,346.8,432.58
+TXN-000839,2025-08-19,2025-08,Q3-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,South,Direct to Consumer,James Wilson,27,9.99,269.73,0,269.73,135,134.73
+TXN-000840,2025-04-29,2025-04,Q2-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,South,Direct to Consumer,Emily Davis,259,3.99,1033.41,10,930.07,414.4,515.67
+TXN-000841,2025-11-15,2025-11,Q4-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,East,Modern Trade,Robert Johnson,368,8.49,3124.32,5,2968.1,1251.2,1716.9
+TXN-000842,2025-07-13,2025-07,Q3-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,Central,Modern Trade,James Wilson,128,4.25,544,15,462.4,230.4,232
+TXN-000843,2025-07-18,2025-07,Q3-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,Central,Modern Trade,David Smith,448,2.99,1339.52,5,1272.54,537.6,734.94
+TXN-000844,2024-12-27,2024-12,Q4-2024,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,East,Direct to Consumer,Emily Davis,29,4.5,130.5,10,117.45,52.2,65.25
+TXN-000845,2024-07-09,2024-07,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,South,E-Commerce,Michael Chang,106,3.49,369.94,25,277.45,169.6,107.85
+TXN-000846,2025-10-15,2025-10,Q4-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,General Trade,Amanda Ross,165,12.5,2062.5,5,1959.38,825,1134.38
+TXN-000847,2024-11-27,2024-11,Q4-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,E-Commerce,Jessica Taylor,53,8.99,476.47,5,452.65,185.5,267.15
+TXN-000848,2025-11-06,2025-11,Q4-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,West,Modern Trade,Emily Davis,513,1.99,1020.87,5,969.83,410.4,559.43
+TXN-000849,2024-11-08,2024-11,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Michael Chang,388,3.49,1354.12,10,1218.71,620.8,597.91
+TXN-000850,2024-08-05,2024-08,Q3-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,Modern Trade,Robert Johnson,194,2.99,580.06,0,580.06,232.8,347.26
+TXN-000851,2025-09-12,2025-09,Q3-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,East,Direct to Consumer,Jessica Taylor,27,2.99,80.73,10,72.66,32.4,40.26
+TXN-000852,2024-04-09,2024-04,Q2-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Emily Davis,306,3.49,1067.94,0,1067.94,489.6,578.34
+TXN-000853,2024-05-06,2024-05,Q2-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,Central,E-Commerce,Emily Davis,123,9.99,1228.77,0,1228.77,615,613.77
+TXN-000854,2024-06-11,2024-06,Q2-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,South,Direct to Consumer,Emily Davis,20,2.99,59.8,5,56.81,24,32.81
+TXN-000855,2024-10-31,2024-10,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Amanda Ross,229,3.49,799.21,10,719.29,366.4,352.89
+TXN-000856,2024-03-18,2024-03,Q1-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,East,General Trade,Amanda Ross,142,4.99,708.58,5,673.15,326.6,346.55
+TXN-000857,2024-03-29,2024-03,Q1-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,East,E-Commerce,Amanda Ross,75,7.99,599.25,25,449.44,240,209.44
+TXN-000858,2025-10-23,2025-10,Q4-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,South,Direct to Consumer,Michael Chang,6,12.5,75,5,71.25,30,41.25
+TXN-000859,2024-09-06,2024-09,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,Central,General Trade,Robert Johnson,78,3.49,272.22,5,258.61,124.8,133.81
+TXN-000860,2024-01-24,2024-01,Q1-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,General Trade,Sarah Jenkins,516,9.99,5154.84,0,5154.84,2580,2574.84
+TXN-000861,2025-10-21,2025-10,Q4-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,South,General Trade,Robert Johnson,130,4.99,648.7,0,648.7,299,349.7
+TXN-000862,2025-11-18,2025-11,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,Direct to Consumer,James Wilson,3,1.99,5.97,10,5.37,2.4,2.97
+TXN-000863,2024-04-19,2024-04,Q2-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,E-Commerce,Sarah Jenkins,103,2.99,307.97,10,277.17,123.6,153.57
+TXN-000864,2024-08-07,2024-08,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,North,Modern Trade,Michael Chang,404,3.49,1409.96,10,1268.96,646.4,622.56
+TXN-000865,2025-02-28,2025-02,Q1-2025,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,North,Modern Trade,Emily Davis,602,3.49,2100.98,10,1890.88,963.2,927.68
+TXN-000866,2025-10-09,2025-10,Q4-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,East,Direct to Consumer,Michael Chang,2,1.99,3.98,5,3.78,1.6,2.18
+TXN-000867,2025-03-26,2025-03,Q1-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,Central,General Trade,Robert Johnson,101,6.25,631.25,5,599.69,252.5,347.19
+TXN-000868,2024-07-25,2024-07,Q3-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,South,E-Commerce,James Wilson,62,2.99,185.38,15,157.57,74.4,83.17
+TXN-000869,2025-04-27,2025-04,Q2-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,Central,Modern Trade,Emily Davis,388,8.49,3294.12,5,3129.41,1319.2,1810.21
+TXN-000870,2024-01-23,2024-01,Q1-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,Central,General Trade,Michael Chang,85,2.99,254.15,5,241.44,102,139.44
+TXN-000871,2025-11-05,2025-11,Q4-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,East,Modern Trade,Amanda Ross,347,4.25,1474.75,15,1253.54,624.6,628.94
+TXN-000872,2025-05-17,2025-05,Q2-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,West,Direct to Consumer,Emily Davis,255,3.99,1017.45,0,1017.45,408,609.45
+TXN-000873,2025-07-10,2025-07,Q3-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,East,Direct to Consumer,David Smith,25,7.99,199.75,0,199.75,87.5,112.25
+TXN-000874,2025-08-13,2025-08,Q3-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,South,E-Commerce,David Smith,108,8.99,970.92,0,970.92,486,484.92
+TXN-000875,2024-11-09,2024-11,Q4-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,West,General Trade,Emily Davis,159,3.49,554.91,5,527.16,222.6,304.56
+TXN-000876,2024-08-18,2024-08,Q3-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,Central,Direct to Consumer,Jessica Taylor,41,6.25,256.25,5,243.44,102.5,140.94
+TXN-000877,2025-05-05,2025-05,Q2-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,East,Direct to Consumer,David Smith,12,6.25,75,10,67.5,30,37.5
+TXN-000878,2024-02-11,2024-02,Q1-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,Direct to Consumer,Michael Chang,11,4.99,54.89,10,49.4,25.3,24.1
+TXN-000879,2024-02-06,2024-02,Q1-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,East,Direct to Consumer,James Wilson,9,7.99,71.91,5,68.31,31.5,36.81
+TXN-000880,2025-10-21,2025-10,Q4-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,Central,Modern Trade,Emily Davis,657,1.99,1307.43,15,1111.32,525.6,585.72
+TXN-000881,2025-01-01,2025-01,Q1-2025,PC-LOT-002,HydraSoft Lotion,Personal Care,Skin Care,North,Modern Trade,James Wilson,272,12.5,3400,5,3230,1360,1870
+TXN-000882,2025-04-13,2025-04,Q2-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,South,Modern Trade,Michael Chang,201,6.25,1256.25,5,1193.44,502.5,690.94
+TXN-000883,2024-11-12,2024-11,Q4-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,South,Modern Trade,Amanda Ross,175,2.99,523.25,10,470.93,210,260.93
+TXN-000884,2024-01-22,2024-01,Q1-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,Modern Trade,Amanda Ross,603,3.99,2405.97,15,2045.07,964.8,1080.27
+TXN-000885,2024-10-01,2024-10,Q4-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,General Trade,David Smith,190,3.49,663.1,5,629.94,266,363.94
+TXN-000886,2025-01-23,2025-01,Q1-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,West,E-Commerce,Amanda Ross,135,1.99,268.65,20,214.92,108,106.92
+TXN-000887,2024-06-05,2024-06,Q2-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,Central,Modern Trade,James Wilson,379,2.99,1133.21,5,1076.55,454.8,621.75
+TXN-000888,2024-09-15,2024-09,Q3-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,Direct to Consumer,Emily Davis,16,8.99,143.84,0,143.84,72,71.84
+TXN-000889,2024-12-03,2024-12,Q4-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,South,E-Commerce,Jessica Taylor,21,7.99,167.79,25,125.84,67.2,58.64
+TXN-000890,2024-09-03,2024-09,Q3-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,South,Modern Trade,Amanda Ross,297,2.99,888.03,10,799.23,356.4,442.83
+TXN-000891,2024-08-24,2024-08,Q3-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,Central,Modern Trade,Emily Davis,390,7.99,3116.1,15,2648.68,1248,1400.68
+TXN-000892,2024-03-29,2024-03,Q1-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,East,General Trade,Amanda Ross,61,8.99,548.39,0,548.39,213.5,334.89
+TXN-000893,2024-11-09,2024-11,Q4-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,Central,Modern Trade,David Smith,479,7.99,3827.21,5,3635.85,1532.8,2103.05
+TXN-000894,2025-05-16,2025-05,Q2-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,Direct to Consumer,David Smith,48,4.99,239.52,5,227.54,110.4,117.14
+TXN-000895,2024-11-10,2024-11,Q4-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,Central,Direct to Consumer,Jessica Taylor,11,2.99,32.89,10,29.6,13.2,16.4
+TXN-000896,2024-03-24,2024-03,Q1-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,North,General Trade,Amanda Ross,342,1.99,680.58,0,680.58,273.6,406.98
+TXN-000897,2024-11-16,2024-11,Q4-2024,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,North,General Trade,Emily Davis,132,4.99,658.68,0,658.68,303.6,355.08
+TXN-000898,2024-04-08,2024-04,Q2-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,West,E-Commerce,Jessica Taylor,55,3.49,191.95,5,182.35,88,94.35
+TXN-000899,2024-10-27,2024-10,Q4-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,East,E-Commerce,Jessica Taylor,127,1.99,252.73,5,240.09,101.6,138.49
+TXN-000900,2024-01-26,2024-01,Q1-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,North,Modern Trade,Robert Johnson,453,7.99,3619.47,10,3257.52,1585.5,1672.02
+TXN-000901,2025-02-05,2025-02,Q1-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,E-Commerce,Emily Davis,239,7.99,1909.61,10,1718.65,764.8,953.85
+TXN-000902,2025-09-05,2025-09,Q3-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,West,E-Commerce,Robert Johnson,76,8.99,683.24,0,683.24,342,341.24
+TXN-000903,2025-11-29,2025-11,Q4-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,Central,E-Commerce,Sarah Jenkins,150,8.99,1348.5,25,1011.38,525,486.38
+TXN-000904,2025-01-15,2025-01,Q1-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,West,E-Commerce,Emily Davis,347,9.99,3466.53,15,2946.55,1735,1211.55
+TXN-000905,2025-11-26,2025-11,Q4-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,South,General Trade,Jessica Taylor,149,7.99,1190.51,0,1190.51,476.8,713.71
+TXN-000906,2025-04-11,2025-04,Q2-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,East,E-Commerce,Emily Davis,258,7.99,2061.42,15,1752.21,825.6,926.61
+TXN-000907,2025-11-23,2025-11,Q4-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,West,Modern Trade,David Smith,165,3.49,575.85,15,489.47,231,258.47
+TXN-000908,2024-04-25,2024-04,Q2-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,East,Direct to Consumer,Michael Chang,24,3.49,83.76,5,79.57,38.4,41.17
+TXN-000909,2024-05-28,2024-05,Q2-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,Central,E-Commerce,Michael Chang,76,8.49,645.24,5,612.98,258.4,354.58
+TXN-000910,2025-11-08,2025-11,Q4-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,Central,Direct to Consumer,David Smith,15,2.99,44.85,5,42.61,18,24.61
+TXN-000911,2025-03-15,2025-03,Q1-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,Central,Direct to Consumer,Michael Chang,11,8.99,98.89,0,98.89,38.5,60.39
+TXN-000912,2024-06-11,2024-06,Q2-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,East,E-Commerce,Jessica Taylor,39,3.99,155.61,15,132.27,62.4,69.87
+TXN-000913,2025-04-17,2025-04,Q2-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,West,E-Commerce,David Smith,135,1.99,268.65,0,268.65,108,160.65
+TXN-000914,2024-10-12,2024-10,Q4-2024,BV-ORG-003,PureOrange Juice,Beverages,Juice,South,E-Commerce,Sarah Jenkins,144,3.99,574.56,0,574.56,230.4,344.16
+TXN-000915,2024-11-15,2024-11,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Michael Chang,216,3.49,753.84,10,678.46,345.6,332.86
+TXN-000916,2025-05-15,2025-05,Q2-2025,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,South,Modern Trade,Emily Davis,592,3.49,2066.08,10,1859.47,947.2,912.27
+TXN-000917,2024-10-26,2024-10,Q4-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,North,Direct to Consumer,Jessica Taylor,5,8.49,42.45,10,38.21,17,21.21
+TXN-000918,2025-03-31,2025-03,Q1-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,East,General Trade,Sarah Jenkins,175,7.99,1398.25,0,1398.25,560,838.25
+TXN-000919,2025-06-12,2025-06,Q2-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,West,E-Commerce,Jessica Taylor,70,7.99,559.3,25,419.47,245,174.47
+TXN-000920,2025-10-25,2025-10,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,North,Direct to Consumer,Emily Davis,190,3.49,663.1,0,663.1,304,359.1
+TXN-000921,2025-06-29,2025-06,Q2-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,North,E-Commerce,David Smith,41,4.5,184.5,10,166.05,73.8,92.25
+TXN-000922,2024-04-07,2024-04,Q2-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,Central,E-Commerce,David Smith,140,3.99,558.6,20,446.88,224,222.88
+TXN-000923,2024-09-18,2024-09,Q3-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,Central,E-Commerce,David Smith,47,3.49,164.03,0,164.03,65.8,98.23
+TXN-000924,2024-10-11,2024-10,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,North,Modern Trade,Jessica Taylor,423,3.49,1476.27,10,1328.64,676.8,651.84
+TXN-000925,2025-01-14,2025-01,Q1-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,West,Direct to Consumer,James Wilson,37,2.99,110.63,5,105.1,44.4,60.7
+TXN-000926,2024-12-27,2024-12,Q4-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,West,General Trade,Michael Chang,195,7.99,1558.05,0,1558.05,624,934.05
+TXN-000927,2025-12-15,2025-12,Q4-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,Direct to Consumer,James Wilson,44,2.99,131.56,5,124.98,52.8,72.18
+TXN-000928,2025-08-06,2025-08,Q3-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,North,E-Commerce,Emily Davis,244,3.99,973.56,15,827.53,439.2,388.33
+TXN-000929,2024-08-13,2024-08,Q3-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,Central,E-Commerce,Amanda Ross,130,7.99,1038.7,20,830.96,416,414.96
+TXN-000930,2024-11-22,2024-11,Q4-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,North,General Trade,Jessica Taylor,152,6.25,950,5,902.5,380,522.5
+TXN-000931,2025-02-10,2025-02,Q1-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,West,E-Commerce,James Wilson,89,3.99,355.11,20,284.09,142.4,141.69
+TXN-000932,2025-11-11,2025-11,Q4-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,General Trade,Emily Davis,226,8.99,2031.74,0,2031.74,1017,1014.74
+TXN-000933,2025-02-14,2025-02,Q1-2025,SN-CKI-003,ChocoDelight Cookies,Snacks,Cookies,Central,General Trade,Emily Davis,346,4.99,1726.54,0,1726.54,795.8,930.74
+TXN-000934,2025-10-03,2025-10,Q4-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,South,General Trade,Sarah Jenkins,160,2.99,478.4,5,454.48,192,262.48
+TXN-000935,2024-04-05,2024-04,Q2-2024,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,South,E-Commerce,David Smith,55,8.99,494.45,20,395.56,192.5,203.06
+TXN-000936,2025-12-30,2025-12,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,Modern Trade,Emily Davis,546,1.99,1086.54,10,977.89,436.8,541.09
+TXN-000937,2025-10-15,2025-10,Q4-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,South,Direct to Consumer,David Smith,30,3.49,104.7,10,94.23,48,46.23
+TXN-000938,2025-09-03,2025-09,Q3-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,Central,General Trade,Sarah Jenkins,65,8.99,584.35,0,584.35,292.5,291.85
+TXN-000939,2025-09-24,2025-09,Q3-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Amanda Ross,287,3.49,1001.63,10,901.47,459.2,442.27
+TXN-000940,2025-10-11,2025-10,Q4-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,South,E-Commerce,Emily Davis,317,7.99,2532.83,5,2406.19,1014.4,1391.79
+TXN-000941,2025-01-09,2025-01,Q1-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,North,Direct to Consumer,Sarah Jenkins,14,4.5,63,10,56.7,25.2,31.5
+TXN-000942,2025-04-23,2025-04,Q2-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,North,General Trade,Robert Johnson,58,8.99,521.42,5,495.35,203,292.35
+TXN-000943,2025-07-11,2025-07,Q3-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,Central,Modern Trade,Michael Chang,292,14.99,4377.08,5,4158.23,1898,2260.23
+TXN-000944,2024-12-26,2024-12,Q4-2024,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,South,Modern Trade,Robert Johnson,103,8.99,925.97,0,925.97,463.5,462.47
+TXN-000945,2025-09-14,2025-09,Q3-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,South,Direct to Consumer,Amanda Ross,41,9.99,409.59,10,368.63,205,163.63
+TXN-000946,2025-11-07,2025-11,Q4-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,E-Commerce,Amanda Ross,143,9.99,1428.57,25,1071.43,715,356.43
+TXN-000947,2024-03-01,2024-03,Q1-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,Central,Modern Trade,Emily Davis,487,1.99,969.13,5,920.67,389.6,531.07
+TXN-000948,2024-06-18,2024-06,Q2-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,North,General Trade,David Smith,156,1.99,310.44,5,294.92,124.8,170.12
+TXN-000949,2025-06-18,2025-06,Q2-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,North,Direct to Consumer,Amanda Ross,15,6.25,93.75,0,93.75,37.5,56.25
+TXN-000950,2024-09-25,2024-09,Q3-2024,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,General Trade,James Wilson,119,3.49,415.31,5,394.54,166.6,227.94
+TXN-000951,2025-07-20,2025-07,Q3-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,East,General Trade,David Smith,73,4.25,310.25,5,294.74,131.4,163.34
+TXN-000952,2024-04-11,2024-04,Q2-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,South,E-Commerce,Sarah Jenkins,77,3.99,307.23,5,291.87,123.2,168.67
+TXN-000953,2024-11-19,2024-11,Q4-2024,HC-DET-001,BrightWash Detergent,Home Care,Laundry,East,General Trade,Sarah Jenkins,140,14.99,2098.6,0,2098.6,910,1188.6
+TXN-000954,2024-05-26,2024-05,Q2-2024,BV-SDA-002,FizzCola Diet,Beverages,Soda,South,General Trade,James Wilson,60,1.99,119.4,5,113.43,48,65.43
+TXN-000955,2024-08-01,2024-08,Q3-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,West,E-Commerce,Sarah Jenkins,29,1.99,57.71,10,51.94,23.2,28.74
+TXN-000956,2025-06-17,2025-06,Q2-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,North,E-Commerce,Emily Davis,386,8.49,3277.14,10,2949.43,1312.4,1637.03
+TXN-000957,2025-05-11,2025-05,Q2-2025,BV-APL-004,AppleHarvest Juice,Beverages,Juice,South,E-Commerce,Michael Chang,72,3.99,287.28,25,215.46,115.2,100.26
+TXN-000958,2025-02-23,2025-02,Q1-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,West,E-Commerce,Sarah Jenkins,81,8.99,728.19,10,655.37,283.5,371.87
+TXN-000959,2025-08-09,2025-08,Q3-2025,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,North,General Trade,Michael Chang,65,2.99,194.35,0,194.35,78,116.35
+TXN-000960,2024-01-07,2024-01,Q1-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,E-Commerce,Amanda Ross,231,3.49,806.19,0,806.19,369.6,436.59
+TXN-000961,2025-07-29,2025-07,Q3-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,East,E-Commerce,Michael Chang,103,6.25,643.75,25,482.81,257.5,225.31
+TXN-000962,2024-05-03,2024-05,Q2-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,North,E-Commerce,Michael Chang,78,3.99,311.22,25,233.42,124.8,108.62
+TXN-000963,2025-02-05,2025-02,Q1-2025,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,East,E-Commerce,Jessica Taylor,70,6.25,437.5,20,350,175,175
+TXN-000964,2025-04-24,2025-04,Q2-2025,PC-FWS-001,NovaGlow Face Wash,Personal Care,Skin Care,West,Direct to Consumer,Emily Davis,288,8.99,2589.12,5,2459.66,1008,1451.66
+TXN-000965,2024-09-09,2024-09,Q3-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,East,General Trade,James Wilson,159,7.99,1270.41,0,1270.41,508.8,761.61
+TXN-000966,2025-09-17,2025-09,Q3-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,David Smith,246,3.49,858.54,0,858.54,393.6,464.94
+TXN-000967,2024-05-27,2024-05,Q2-2024,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,North,Modern Trade,Michael Chang,412,7.99,3291.88,0,3291.88,1442,1849.88
+TXN-000968,2025-04-25,2025-04,Q2-2025,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,Central,General Trade,Emily Davis,321,3.99,1280.79,5,1216.75,577.8,638.95
+TXN-000969,2025-11-20,2025-11,Q4-2025,HC-FAB-002,SoftFresh Fabric Softener,Home Care,Laundry,Central,Modern Trade,Emily Davis,493,7.99,3939.07,10,3545.16,1725.5,1819.66
+TXN-000970,2025-01-25,2025-01,Q1-2025,BV-ORG-003,PureOrange Juice,Beverages,Juice,North,Modern Trade,Emily Davis,700,3.99,2793,0,2793,1120,1673
+TXN-000971,2024-05-28,2024-05,Q2-2024,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,South,General Trade,Sarah Jenkins,130,8.49,1103.7,5,1048.52,442,606.52
+TXN-000972,2025-09-20,2025-09,Q3-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,South,Modern Trade,Emily Davis,354,1.99,704.46,10,634.01,283.2,350.81
+TXN-000973,2025-11-23,2025-11,Q4-2025,SN-ALM-005,NutriMix Almonds,Snacks,Nuts,West,General Trade,Sarah Jenkins,86,8.99,773.14,5,734.48,387,347.48
+TXN-000974,2024-05-19,2024-05,Q2-2024,SN-CHP-002,NovaChips Barbecue,Snacks,Chips,East,General Trade,David Smith,80,3.49,279.2,0,279.2,128,151.2
+TXN-000975,2025-12-06,2025-12,Q4-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,North,General Trade,James Wilson,172,3.49,600.28,5,570.27,240.8,329.47
+TXN-000976,2025-03-31,2025-03,Q1-2025,HC-DET-001,BrightWash Detergent,Home Care,Laundry,East,General Trade,Emily Davis,253,14.99,3792.47,5,3602.85,1644.5,1958.35
+TXN-000977,2025-04-17,2025-04,Q2-2025,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,South,E-Commerce,Amanda Ross,149,2.99,445.51,5,423.23,178.8,244.43
+TXN-000978,2025-01-17,2025-01,Q1-2025,PC-CND-006,SilkShine Conditioner,Personal Care,Hair Care,East,General Trade,Amanda Ross,165,8.49,1400.85,5,1330.81,561,769.81
+TXN-000979,2025-11-11,2025-11,Q4-2025,BV-SDA-001,FizzCola Classic,Beverages,Soda,West,E-Commerce,James Wilson,80,1.99,159.2,25,119.4,64,55.4
+TXN-000980,2024-03-01,2024-03,Q1-2024,BV-ENG-005,TurboCharge Blue,Beverages,Energy Drinks,South,General Trade,Emily Davis,182,2.99,544.18,5,516.97,218.4,298.57
+TXN-000981,2024-04-26,2024-04,Q2-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Direct to Consumer,Robert Johnson,214,3.49,746.86,0,746.86,342.4,404.46
+TXN-000982,2025-07-16,2025-07,Q3-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,Central,Direct to Consumer,Emily Davis,240,1.99,477.6,10,429.84,192,237.84
+TXN-000983,2024-01-14,2024-01,Q1-2024,PC-MWH-004,ShieldMint Mouthwash,Personal Care,Oral Care,Central,General Trade,Amanda Ross,75,6.25,468.75,5,445.31,187.5,257.81
+TXN-000984,2024-12-04,2024-12,Q4-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,General Trade,Michael Chang,240,3.49,837.6,0,837.6,384,453.6
+TXN-000985,2024-05-29,2024-05,Q2-2024,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,Central,General Trade,Emily Davis,179,7.99,1430.21,0,1430.21,572.8,857.41
+TXN-000986,2024-11-26,2024-11,Q4-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,Central,Direct to Consumer,Amanda Ross,44,9.99,439.56,10,395.6,220,175.6
+TXN-000987,2024-02-28,2024-02,Q1-2024,BV-ENG-006,TurboCharge Red,Beverages,Energy Drinks,Central,General Trade,Jessica Taylor,190,2.99,568.1,0,568.1,228,340.1
+TXN-000988,2025-11-05,2025-11,Q4-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,South,Modern Trade,Emily Davis,428,3.49,1493.72,0,1493.72,599.2,894.52
+TXN-000989,2024-08-11,2024-08,Q3-2024,BV-SDA-001,FizzCola Classic,Beverages,Soda,East,E-Commerce,Michael Chang,21,1.99,41.79,15,35.52,16.8,18.72
+TXN-000990,2025-06-01,2025-06,Q2-2025,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,James Wilson,430,3.49,1500.7,10,1350.63,688,662.63
+TXN-000991,2025-07-19,2025-07,Q3-2025,PC-SHM-005,SilkShine Shampoo,Personal Care,Hair Care,North,Modern Trade,Robert Johnson,494,7.99,3947.06,15,3355,1580.8,1774.2
+TXN-000992,2025-06-02,2025-06,Q2-2025,BV-SDA-002,FizzCola Diet,Beverages,Soda,South,General Trade,Emily Davis,311,1.99,618.89,0,618.89,248.8,370.09
+TXN-000993,2025-08-19,2025-08,Q3-2025,SN-CSW-006,Salted Cashews,Snacks,Nuts,North,Direct to Consumer,Jessica Taylor,39,9.99,389.61,0,389.61,195,194.61
+TXN-000994,2025-05-16,2025-05,Q2-2025,HC-DSH-003,SparkleDish Liquid,Home Care,Kitchen,South,Modern Trade,Robert Johnson,140,3.49,488.6,15,415.31,196,219.31
+TXN-000995,2025-01-01,2025-01,Q1-2025,HC-SRF-004,CleanMax Surface Spray,Home Care,Kitchen,North,Modern Trade,Jessica Taylor,287,4.25,1219.75,10,1097.78,516.6,581.18
+TXN-000996,2024-07-29,2024-07,Q3-2024,SN-CHP-001,NovaChips Classic,Snacks,Chips,West,Modern Trade,Jessica Taylor,381,3.49,1329.69,0,1329.69,609.6,720.09
+TXN-000997,2024-09-22,2024-09,Q3-2024,SN-CSW-006,Salted Cashews,Snacks,Nuts,South,Direct to Consumer,Emily Davis,20,9.99,199.8,5,189.81,100,89.81
+TXN-000998,2024-02-16,2024-02,Q1-2024,BV-APL-004,AppleHarvest Juice,Beverages,Juice,Central,E-Commerce,Sarah Jenkins,146,3.99,582.54,25,436.9,233.6,203.3
+TXN-000999,2025-10-28,2025-10,Q4-2025,PC-TPE-003,PureWhite Toothpaste,Personal Care,Oral Care,Central,Modern Trade,Emily Davis,392,4.5,1764,0,1764,705.6,1058.4
+TXN-001000,2024-02-23,2024-02,Q1-2024,SN-BTS-004,OatEnergy Bites,Snacks,Cookies,South,Direct to Consumer,Emily Davis,28,3.99,111.72,5,106.13,50.4,55.73
